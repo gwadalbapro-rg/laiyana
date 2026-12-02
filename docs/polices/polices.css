@@ -4,3 +4,7 @@
 @font-face { font-family: 'Fraunces Variable'; font-style: normal; font-display: swap; font-weight: 100 900; src: url('fraunces-latin-full-normal.woff2') format('woff2-variations'); }
 @font-face { font-family: 'Urbanist Variable'; font-style: normal; font-display: swap; font-weight: 100 900; src: url('urbanist-latin-wght-normal.woff2') format('woff2-variations'); }
 @font-face { font-family: 'Figtree Variable'; font-style: normal; font-display: swap; font-weight: 300 900; src: url('figtree-latin-wght-normal.woff2') format('woff2-variations'); }
+/* Texte en Urbanist (2/12/2026, comme l'app) ; ses chiffres, deux-points et signe moins en Figtree (le 1 d'Urbanist n'est qu'un bâton). */
+@font-face { font-family: 'Laiyana chiffres'; font-style: normal; font-display: swap; font-weight: 300 900; src: url('figtree-latin-wght-normal.woff2') format('woff2-variations'); unicode-range: U+0030-0039, U+003A, U+2212; }
+/* Paroles en Rubik (2/12/2026, comme l'app). */
+@font-face { font-family: 'Rubik Variable'; font-style: normal; font-display: swap; font-weight: 300 900; src: url('rubik-latin-wght-normal.woff2') format('woff2-variations'); }

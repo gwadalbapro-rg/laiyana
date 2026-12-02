@@ -29,7 +29,7 @@ It's named after my little niece, Laïyana, who has been my biggest inspiration.
 
 ### Sound
 
-- **Bit-perfect playback** through WASAPI exclusive mode or ASIO. Nothing touches the signal unless you ask for it.
+- **Bit-perfect playback** through WASAPI exclusive mode or ASIO. In studio mode, nothing touches the signal; in normal mode, the signal path tells you what Windows or your settings change.
 - **DSD** (DSF and DFF) over DoP, or converted to PCM when your DAC can't take it.
 - **Signal path you can trust**: the player bar says *Bit-perfect* only when it's true. One click shows every step, from the file to your DAC, and tells you exactly what changed the signal, if anything (volume, resampling, ReplayGain).
 - **Resampling only when needed**, if your device refuses a sample rate in exclusive mode, with high-quality linear-phase filtering and a single TPDF dither.

@@ -30,7 +30,7 @@
   :root { --bg: #121110; --bg-2: #1b1a18; --bg-3: #232120; --text: #edeae4; --text-2: #a39f97; --brand: #cbbbff; --courbe: cubic-bezier(0.4, 0, 0.2, 1); --rayon: 18px; }
   * { box-sizing: border-box; margin: 0; }
   html { scroll-behavior: smooth; scroll-padding-top: 76px; }
-  body { background: var(--bg); color: var(--text); font-family: 'Nunito Variable', system-ui, sans-serif; font-size: 17px; line-height: 1.55; font-weight: 600; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+  body { background: var(--bg); color: var(--text); font-family: 'Laiyana chiffres', 'Urbanist Variable', 'Figtree Variable', system-ui, sans-serif; font-size: 17px; line-height: 1.55; font-weight: 550; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
   a { color: inherit; }
   .display { font-family: 'Urbanist Variable', system-ui, sans-serif; font-weight: 700; letter-spacing: -0.02em; line-height: 1.04; text-wrap: balance; }
   .page { width: min(1180px, calc(100vw - 48px)); margin: 0 auto; }
@@ -88,7 +88,8 @@
   .vive .qui { margin: 12px 0 0; color: rgba(255,255,255,.72); font-size: 15px; }
   .vive .paroles { --l: clamp(30px, 3vw, 40px); height: calc(var(--l) * 4); margin-top: 26px; overflow: hidden; -webkit-mask-image: linear-gradient(transparent, #000 22%, #000 70%, transparent); mask-image: linear-gradient(transparent, #000 22%, #000 70%, transparent); }
   .vive ol { margin: 0; padding: 0; list-style: none; animation: defile 12s linear infinite; }
-  .vive li { height: var(--l); line-height: var(--l); font-size: clamp(15px, 1.6vw, 21px); font-weight: 800; color: #fff; opacity: .42; white-space: nowrap; animation: allume 12s linear infinite; }
+  /* Paroles en Rubik Medium, comme dans l'app (2/12/2026). */
+  .vive li { height: var(--l); line-height: var(--l); font-family: 'Rubik Variable', 'Figtree Variable', system-ui, sans-serif; font-size: clamp(15px, 1.6vw, 21px); font-weight: 500; color: #fff; opacity: .42; white-space: nowrap; animation: allume 12s linear infinite; }
   @keyframes defile { 0%, 23% { transform: translateY(0); } 25%, 48% { transform: translateY(calc(var(--l) * -1)); } 50%, 73% { transform: translateY(calc(var(--l) * -2)); } 75%, 98% { transform: translateY(calc(var(--l) * -3)); } 100% { transform: translateY(calc(var(--l) * -4)); } }
   @keyframes allume { 0% { opacity: .42; } 2%, 23% { opacity: 1; } 25%, 100% { opacity: .42; } }
   .vive .signal { margin: 22px 0 0; font-size: 14px; font-weight: 800; color: #E9C77B; }
@@ -153,7 +154,7 @@
   .sig-verdict { margin-top: 4px; min-height: 64px; text-align: center; font-family: 'Urbanist Variable', system-ui, sans-serif; font-weight: 700; font-size: 30px; letter-spacing: -0.01em; }
   .sig-verdict span { display: inline-block; animation: verdict-entre 420ms var(--courbe) both; }
   .sig-verdict .intact { color: var(--brand); }
-  .sig-verdict .touche { display: inline-grid; gap: 2px; color: var(--text-2); font-family: 'Nunito Variable', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 0; }
+  .sig-verdict .touche { display: inline-grid; gap: 2px; color: var(--text-2); font-family: 'Laiyana chiffres', 'Urbanist Variable', 'Figtree Variable', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 0; }
   .sig-verdict .touche b { color: var(--text); font-family: 'Urbanist Variable', system-ui, sans-serif; font-size: 30px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.2; }
   @keyframes verdict-entre { from { opacity: 0; transform: scale(0.94); } }
   .signal .note { display: block; margin-top: 14px; text-align: center; }
@@ -329,6 +330,8 @@
     <h2 class="display monte">Your whole collection,<br>at a glance</h2>
     <p class="texte monte" style="--rang:1">Your albums in a grid, covers first. Click one and its preview opens in place, in the colours of its cover: its tracks are right there, without leaving the grid.</p>
     <div class="monte" style="--rang:2"><ul class="points"><li>Thousands of albums without slowing down</li><li>Preview without leaving the grid</li><li>One letter, and you are there</li></ul></div>
+    <p class="texte monte">The first time, your music sorts itself: pick the folder, and the albums drop into the crate one by one.</p>
+    <div class="scene large monte"><video class="boucle fondu" poster="boucles/affiches/premier.jpg" preload="none" muted loop playsinline aria-label="First launch: you pick your music folder, the covers drop one by one into the crate, then “Your collection is ready”"><source src="boucles/premier.mp4" type="video/mp4"></video></div>
     <div class="scene large monte"><video class="boucle fondu" poster="boucles/affiches/lettre.jpg" preload="none" muted loop playsinline aria-label="The album grid: a letter picked at the top, the other albums fade, those of the letter stay sharp"><source src="boucles/lettre.mp4" type="video/mp4"></video></div>
   </section>
 
