@@ -333,6 +333,13 @@
     <div class="scene large monte"><video class="boucle fondu" poster="boucles/affiches/lettre.jpg" preload="none" muted loop playsinline aria-label="The album grid: a letter picked at the top, the other albums fade, those of the letter stay sharp"><source src="boucles/lettre.mp4" type="video/mp4"></video></div>
   </section>
 
+  <section class="chapitre" id="artistes">
+    <h2 class="display monte">Your artists,<br>up close</h2>
+    <p class="texte monte" style="--rang:1">On an artist’s page, a large image greets them, found on its own if you turned on online search. Prefer your own? Drop it at the top of their page, then frame it the way you like.</p>
+    <div class="monte" style="--rang:2"><ul class="points"><li>Their banner, found on its own</li><li>Or your image, dropped on their page</li><li>Framed by hand, like their photo</li></ul></div>
+    <div class="scene large monte"><img class="boucle fondu" src="artiste-en.jpg" width="1600" height="1000" loading="lazy" alt="Zedor’s artist page: a large banner from the “Pixel” cover at the top, their name, then their most played tracks"></div>
+  </section>
+
   <section class="chapitre cote" id="annee">
     <div class="affiche monte"><img src="affiche-en.jpg" width="1248" height="1560" loading="lazy" alt="The “Your year in music” poster: the most played album and its vinyl, hours listened, artists, the song and the month of the year"></div>
     <div class="cote-texte">
@@ -353,14 +360,14 @@
     <div class="deux">
       <div class="offre monte">
         <h3>Free, and complete</h3>
-        <p>Everything you saw above, except headphone correction, is free and will stay free. No account, no ads, no collection limit.</p>
-        <ul><li>Bit-perfect playback, WASAPI exclusive, ASIO, DSD</li><li>Sleeve, Flow, booklets, lyrics, credits</li><li>Parametric equalizer</li><li>Duplicates</li><li>Your year in music</li><li>Updates included</li></ul>
+        <p>Everything you saw above is free and will stay free. No account, no ads, no collection limit.</p>
+        <ul><li>Bit-perfect playback, WASAPI exclusive, ASIO, DSD</li><li>Sleeve, Flow, booklets, lyrics, credits</li><li>Artist pages, with banners</li><li>Parametric equalizer</li><li>Duplicates</li><li>Your year in music</li><li>Updates included</li></ul>
         <a class="store" href="#telecharger"><span class="fen"><i></i><i></i><i></i><i></i></span><span><small>Coming soon to the</small>Microsoft Store</span></a>
       </div>
       <div class="offre pro monte" style="--rang:1">
         <h3>Laïyana Pro, coming later</h3>
-        <p>An optional Pro, later, for what tunes the sound. One licence, no subscription. It grows over time: new features arrive with each version, included in your licence.</p>
-        <ul><li>Headphone correction</li><li>Quality check for your collection</li><li>Player sync</li></ul>
+        <p>An optional Pro will come later. One licence, no subscription. I’d rather not announce anything before it’s ready: leave your address, I’ll write to you on release day.</p>
+        
         <p class="fine">Nothing that’s free today will ever move to Pro.</p>
         <a class="bouton attente" href="mailto:contact@laiyana.app?subject=Laïyana%20Pro:%20tell%20me%20when%20it%20is%20out">Tell me when it is out</a>
         <p class="attente-note">One message only, on release day, to contact@laiyana.app</p>
@@ -370,7 +377,7 @@
 
   <section class="faq" id="questions">
     <h2 class="display monte">Questions</h2>
-    <details open><summary>Do I need a DAC?</summary><p>No. In studio mode, Laïyana plays bit-perfect on your computer’s sound card. A DAC and good headphones let you hear everything your files hold, especially in Hi-Res.</p></details><details><summary>What is the difference between WASAPI exclusive and ASIO?</summary><p>Both bypass the Windows mixer. WASAPI exclusive works with every card; ASIO goes through your DAC maker’s driver.</p></details><details><summary>Does my collection stay on my PC?</summary><p>Yes. Laïyana reads your folders, moves nothing without asking, and never sends it anywhere. Online lookups (artist info, lyrics) are off by default, need no account and only send names and titles.</p></details><details><summary>Where does Laïyana find booklets?</summary><p>With your music, with nothing else to install: the scans in the album folder and its image subfolders (Scans, Artwork, Booklet…), in name order, and PDF booklets, page by page. The cover alone does not count as a booklet. An album preview shows its page count, the grid has a “With booklet” filter, and you leaf through them full size in Sleeve.</p></details><details><summary>What about Mac or Linux?</summary><p>Not yet: Laïyana is made for Windows first, where it talks straight to your sound card. A Mac version will come later, funded by Pro (I’ll need a Mac to build it). No date promised.</p></details><details><summary>What’s the catch?</summary><p>Laïyana is free, no account, no ads. An optional Pro will come later (headphone correction, quality check, player sync). Nothing that’s free today will ever move to Pro.</p></details><details><summary>I just want to play a file.</summary><p>Open a file, it plays. Sort your music whenever you like: double-click a track or drop it on the window, and Laïyana plays it right away, nothing to sort first. Your library can wait.</p></details><details><summary>I found a bug.</summary><p>Press Ctrl + Shift + R in the app: a report is copied. Paste it into an issue on GitHub, or email it to contact@laiyana.app.</p></details>
+    <details open><summary>Do I need a DAC?</summary><p>No. In studio mode, Laïyana plays bit-perfect on your computer’s sound card. A DAC and good headphones let you hear everything your files hold, especially in Hi-Res.</p></details><details><summary>What is the difference between WASAPI exclusive and ASIO?</summary><p>Both bypass the Windows mixer. WASAPI exclusive works with every card; ASIO goes through your DAC maker’s driver.</p></details><details><summary>Does my collection stay on my PC?</summary><p>Yes. Laïyana reads your folders, moves nothing without asking, and never sends it anywhere. Online lookups (artist info, lyrics) are off by default, need no account and only send names and titles.</p></details><details><summary>Where does Laïyana find booklets?</summary><p>With your music, with nothing else to install: the scans in the album folder and its image subfolders (Scans, Artwork, Booklet…), in name order, and PDF booklets, page by page. The cover alone does not count as a booklet. An album preview shows its page count, the grid has a “With booklet” filter, and you leaf through them full size in Sleeve.</p></details><details><summary>What about Mac or Linux?</summary><p>Not for now: Laïyana is made for Windows, where it talks straight to your sound card.</p></details><details><summary>What’s the catch?</summary><p>Laïyana is free, no account, no ads. An optional Pro will come later, one licence, no subscription. Nothing that’s free today will ever move to Pro.</p></details><details><summary>I just want to play a file.</summary><p>Open a file, it plays. Sort your music whenever you like: double-click a track or drop it on the window, and Laïyana plays it right away, nothing to sort first. Your library can wait.</p></details><details><summary>I found a bug.</summary><p>Press Ctrl + Shift + R in the app: a report is copied. Paste it into an issue on GitHub, or email it to contact@laiyana.app.</p></details>
   </section>
 
   <section class="fin">

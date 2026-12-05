@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quoi de neuf · Laïyana</title>
+<meta name="description" content="Chaque version de Laïyana : ce qui a été corrigé, ce qui a été amélioré.">
+<link rel="canonical" href="https://laiyana.app/quoi-de-neuf.html">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="favicon-32.png">
+<style>
+  @import url('polices/polices.css');
+  /* Le journal des versions (28/11/2026) : Berceuse comme le site ; une version par bloc, une capture pour la nouveauté marquante. */
+  :root { --bg: #121110; --bg-2: #1b1a18; --bg-3: #232120; --text: #edeae4; --text-2: #a39f97; --brand: #cbbbff; --courbe: cubic-bezier(0.4, 0, 0.2, 1); --rayon: 18px; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--bg); color: var(--text); font-family: 'Laiyana chiffres', 'Urbanist Variable', 'Figtree Variable', system-ui, sans-serif; font-size: 17px; line-height: 1.55; font-weight: 550; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .display { font-family: 'Urbanist Variable', system-ui, sans-serif; font-weight: 700; letter-spacing: -0.02em; line-height: 1.04; text-wrap: balance; }
+  .page { width: min(860px, calc(100vw - 32px)); margin: 0 auto; }
+  nav { display: flex; align-items: center; gap: 24px; padding: 14px 0; }
+  .marque { display: flex; align-items: center; gap: 10px; font-family: 'Figtree Variable', system-ui, sans-serif; font-weight: 700; font-size: 21px; letter-spacing: -0.01em; text-decoration: none; }
+  .marque img { width: 30px; height: 30px; border-radius: 8px; }
+  .retour { margin-left: auto; font-size: 15px; font-weight: 700; color: var(--text-2); text-decoration: none; transition: color 180ms var(--courbe); }
+  .retour:hover { color: var(--text); }
+  :focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; border-radius: 6px; }
+
+  header { padding: 72px 0 24px; }
+  h1 { font-size: clamp(40px, 6vw, 72px); }
+  .sous { margin-top: 18px; max-width: 560px; color: var(--text-2); font-size: clamp(17px, 1.6vw, 20px); }
+
+  .version { padding: 56px 0; }
+  .version + .version { padding-top: 24px; }
+  #v1-0-0 { padding-top: 32px; }
+  .tete { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 18px; }
+  .tete h2 { font-size: clamp(36px, 5vw, 56px); }
+  .tete time { color: var(--text-2); font-size: 16px; }
+  .capture { margin: 28px 0 8px; border-radius: var(--rayon); overflow: hidden; background: var(--bg-2); }
+  .capture img { display: block; width: 100%; height: auto; }
+  figcaption { padding: 12px 18px 14px; color: var(--text-2); font-size: 15px; }
+  h3 { margin: 32px 0 10px; font-family: 'Urbanist Variable', system-ui, sans-serif; font-weight: 700; font-size: 21px; }
+  ul { padding-left: 0; list-style: none; display: grid; gap: 10px; }
+  li { position: relative; padding-left: 22px; color: var(--text); }
+  li::before { content: ''; position: absolute; left: 2px; top: 0.72em; width: 6px; height: 6px; border-radius: 50%; background: var(--text-2); }
+  .merci { margin-top: 28px; color: var(--text-2); }
+  .merci b { color: var(--text); }
+  footer { padding: 48px 0 72px; color: var(--text-2); font-size: 15px; }
+  @media (max-width: 640px) { header { padding-top: 48px; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <nav>
+    <a class="marque" href="./"><img src="icone.png" alt="">laïyana</a>
+    <a class="retour" href="./">Retour au site</a>
+  </nav>
+
+  <header>
+    <h1 class="display">Quoi de neuf</h1>
+    <p class="sous">Chaque version de Laïyana, ce qui a été corrigé et ce qui a été amélioré. La plupart des corrections viennent de vos rapports.</p>
+  </header>
+
+  <!-- 1.0.1 fondue dans la 1.0 (29/11/2026, sortie le 8 décembre) : la prochaine version s'ajoutera ici. -->
+  <section class="version" id="v1-0-0">
+    <div class="tete"><h2 class="display">1.0.0</h2><time datetime="2026-12-08">8 décembre 2026</time></div>
+    <ul style="margin-top: 20px">
+      <li>Première version publique, sur le Microsoft Store.</li>
+    </ul>
+  </section>
+
+  <footer>Un souci ? Dans l'app, Ctrl + Maj + R copie un rapport : colle-le dans un e-mail à contact@laiyana.app.</footer>
+</div>
+</body>
+</html>

@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- Privacy page of laiyana.app (8/11/2026), English version of confidentialite.html. Vérifiée sur le code : services
-     contactés = ceux de src-tauri/src/en_ligne.rs, rien d'autre ; aucun compte, aucune mesure d'audience. Réécrite le 16/11/2026 après relecture du code : un réglage par famille d'échanges (Chercher en ligne, Paroles en ligne, Radio et podcasts), tous éteints par défaut ; diffusion sur le réseau local. -->
+     contactés = ceux de src-tauri/src/en_ligne.rs, rien d'autre ; aucun compte, aucune mesure d'audience. Réécrite le 16/11/2026 après relecture du code : un réglage par famille d'échanges (Chercher en ligne, Paroles en ligne ; Radio et podcasts retirés le 5/12/2026, à remettre avec la 1.1 Radio), tous éteints par défaut ; diffusion sur le réseau local retirée le 5/12/2026, à remettre avec la 1.2. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -36,19 +36,20 @@
   <nav><a href="en.html">laïyana</a><span class="langue"><a href="confidentialite.html" style="font:inherit;color:inherit">FR</a> · <b>EN</b></span></nav>
   <h1>Privacy</h1>
   <p class="date">Updated November 24, 2026</p>
-  <p class="bref">Laïyana collects nothing about you. No account, no ads, no analytics, nothing sent without you knowing.</p>
+  <p class="bref">Laïyana collects nothing about you. No account, no ads, nothing sent without you knowing. The only counting possible is anonymous, and off by default.</p>
 
   <h2>What stays on your computer</h2>
   <p>Your collection, plays, playlists, favorites, lyrics and settings are kept in Laïyana's data folder, on your PC. They never leave it, unless you make a backup yourself (Settings › My data).</p>
 
   <h2>What goes online</h2>
-  <p>Nothing by default. Every exchange with the internet depends on a setting you turn on yourself, and can turn off at any time (Settings › Online). There are no analytics, in any case.</p>
+  <p>Nothing by default. Every exchange with the internet depends on a setting you turn on yourself, and can turn off at any time (Settings › Online). The only counting possible is anonymous, and off by default.</p>
 
   <h3>Look online <span>off by default</span></h3>
   <p>To find artist photos, biographies, missing covers and credits, Laïyana sends <b>the artist's name and the album or track title</b>, and for credits <b>the track's length</b>, to these open services:</p>
   <ul>
     <li><b>MusicBrainz</b> and <b>Cover Art Archive</b>: credits and covers;</li>
-    <li><b>Wikidata</b>, <b>Wikipedia</b> and <b>Wikimedia Commons</b>: artist photos and biographies.</li>
+    <li><b>Wikidata</b>, <b>Wikipedia</b> and <b>Wikimedia Commons</b>: artist photos and biographies;</li>
+    <li><b>fanart.tv</b>: artist photos, requested by the artist's MusicBrainz ID only.</li>
   </ul>
 
   <h3>Online lyrics <span>off by default</span></h3>
@@ -57,19 +58,17 @@
   <h3>Last.fm <span>off by default</span></h3>
   <p>If you connect your Last.fm account (Settings › Online), Laïyana sends it, for each track played past its halfway point, <b>the artist, title, album, album artist, length and time played</b>, as well as the track now playing. When you connect, your plays from the last 14 days are sent too. Never a file name. The session key is kept in Windows Credential Manager; “Disconnect” erases it. What Last.fm does with these plays falls under its own privacy policy.</p>
 
-  <h3>Radio and podcasts <span>off by default, in trial</span></h3>
-  <p>These two tabs are in trial and will arrive in an update. If you turn them on:</p>
+  <p>In every case, no file name or path on your drive is ever sent to an online service, and no identifier, except the random number of anonymous counting if you turn it on. As with any website, the services contacted see your IP address; their own privacy policies apply.</p>
+
+  <h3>Count anonymously <span>off by default</span></h3>
+  <p>If you turn it on (Settings › Online, “Help Laïyana”), Laïyana sends at most once a week, and not before a week after turning it on, a short report to <b>comptage.laiyana.app</b>:</p>
   <ul>
-    <li>the station directory comes from <b>Radio Browser</b>, and your station search is sent to it;</li>
-    <li>your podcast search is sent to <b>Apple's (iTunes)</b> directory;</li>
-    <li>the audio, the episode list and the images come straight from <b>each station's and each podcast's own servers</b>;</li>
-    <li>for Radio France stations, the current title is read from <b>api.radiofrance.fr</b>.</li>
+    <li>Laïyana's version;</li>
+    <li>your DAC's model, read from its USB numbers (vendor and product), if it is connected over USB;</li>
+    <li>whether you listened to hi-res, to DSD, and bit-perfect, that week: yes or no, nothing more;</li>
+    <li>a number drawn at random on your PC, so the same computer isn't counted twice. It is linked to nothing else.</li>
   </ul>
-
-  <h3>Playing over your local network</h3>
-  <p>When you send music to a device at home (DLNA player, Chromecast), Laïyana talks to it directly: the track, its title, artist and album go to that device. <b>Nothing leaves your local network.</b></p>
-
-  <p>In every case, no identifier, file name or path on your drive is ever sent to an online service. As with any website, the services contacted see your IP address; their own privacy policies apply.</p>
+  <p>Never a track, album, artist or file name, never your collection. Your IP address isn't kept. The reports help know which DACs and formats to care for first, and show manufacturers and music services, in overall figures only, how many people listen with Laïyana. They are kept for two years at most, on a Cloudflare server. If you turn the switch off, nothing more is sent, and your random number is erased from your PC.</p>
 
   <h2>Problem reports</h2>
   <p>Ctrl + Shift + R copies a technical report (the open page, playback, audio output, errors) to your clipboard. It goes nowhere: you choose whether to paste it, for example into a GitHub issue.</p>
