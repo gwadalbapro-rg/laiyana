@@ -32,7 +32,7 @@
   html { scroll-behavior: smooth; scroll-padding-top: 76px; }
   body { background: var(--bg); color: var(--text); font-family: 'Laiyana chiffres', 'Urbanist Variable', 'Figtree Variable', system-ui, sans-serif; font-size: 17px; line-height: 1.55; font-weight: 550; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
   a { color: inherit; }
-  .display { font-family: 'Urbanist Variable', system-ui, sans-serif; font-weight: 700; letter-spacing: -0.02em; line-height: 1.04; text-wrap: balance; }
+  .display { font-family: 'Laiyana chiffres', 'Urbanist Variable', system-ui, sans-serif; font-weight: 700; letter-spacing: -0.02em; line-height: 1.04; text-wrap: balance; }
   .page { width: min(1180px, calc(100vw - 48px)); margin: 0 auto; }
 
   /* La barre du haut : toujours là, le bouton Télécharger compris, même au téléphone. */
@@ -88,8 +88,8 @@
   .vive .qui { margin: 12px 0 0; color: rgba(255,255,255,.72); font-size: 15px; }
   .vive .paroles { --l: clamp(30px, 3vw, 40px); height: calc(var(--l) * 4); margin-top: 26px; overflow: hidden; -webkit-mask-image: linear-gradient(transparent, #000 22%, #000 70%, transparent); mask-image: linear-gradient(transparent, #000 22%, #000 70%, transparent); }
   .vive ol { margin: 0; padding: 0; list-style: none; animation: defile 12s linear infinite; }
-  /* Paroles en Rubik Medium, comme dans l'app (2/12/2026). */
-  .vive li { height: var(--l); line-height: var(--l); font-family: 'Rubik Variable', 'Figtree Variable', system-ui, sans-serif; font-size: clamp(15px, 1.6vw, 21px); font-weight: 500; color: #fff; opacity: .42; white-space: nowrap; animation: allume 12s linear infinite; }
+  /* Paroles en Wix Madefor Display 650, resserrée, comme dans l'app (7/12/2026 ; Mulish du 5 au 6/12, Rubik avant). */
+  .vive li { height: var(--l); line-height: var(--l); font-family: 'Wix Madefor Display Variable', 'Figtree Variable', system-ui, sans-serif; font-size: clamp(15px, 1.6vw, 21px); font-weight: 650; letter-spacing: -0.03em; word-spacing: 0.08em; color: #fff; opacity: .42; white-space: nowrap; animation: allume 12s linear infinite; }
   @keyframes defile { 0%, 23% { transform: translateY(0); } 25%, 48% { transform: translateY(calc(var(--l) * -1)); } 50%, 73% { transform: translateY(calc(var(--l) * -2)); } 75%, 98% { transform: translateY(calc(var(--l) * -3)); } 100% { transform: translateY(calc(var(--l) * -4)); } }
   @keyframes allume { 0% { opacity: .42; } 2%, 23% { opacity: 1; } 25%, 100% { opacity: .42; } }
   .vive .signal { margin: 22px 0 0; font-size: 14px; font-weight: 800; color: #E9C77B; }
@@ -149,6 +149,16 @@
   .sig-etapes .modifie .pt { background: var(--text); color: #121110; }
   .sig-etapes b { display: block; font-weight: 800; }
   .sig-etapes span.d { color: var(--text-2); font-size: 15px; }
+  /* À l'horizontale sur ordinateur (7/12/2026, Cédric : « on est sur une page web ») : le trajet se lit de gauche à droite,
+     point au-dessus, texte centré dessous, le trait relie les points. Au téléphone, la colonne reste. */
+  @media (min-width: 821px) {
+    .signal { width: min(1080px, 100%); }
+    .sig-etapes { display: flex; min-height: 0; margin-top: 40px; }
+    .sig-etapes li { flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 0 10px 28px; text-align: center; }
+    .sig-etapes li::before { left: calc(50% + 21px); right: calc(-50% + 21px); top: 12px; bottom: auto; width: auto; height: 2px; transform-origin: 0 50%; }
+    .sig-etapes .pt { margin-top: 0; }
+    .sig-etapes span.d { display: block; margin-top: 2px; text-wrap: balance; }
+  }
   .sig-etapes li.entre { animation: etape-entre 420ms var(--courbe) both; animation-delay: calc(var(--rang, 0) * 60ms); }
   @keyframes etape-entre { from { opacity: 0; transform: translateY(12px); } }
   .sig-verdict { margin-top: 4px; min-height: 64px; text-align: center; font-family: 'Urbanist Variable', system-ui, sans-serif; font-weight: 700; font-size: 30px; letter-spacing: -0.01em; }
@@ -330,6 +340,9 @@
     <h2 class="display monte">Toute ta collection,<br>d'un coup d'œil</h2>
     <p class="texte monte" style="--rang:1">Tes albums en grille, les pochettes d'abord. Un clic sur l'un d'eux ouvre son aperçu sur place, aux couleurs de sa pochette&nbsp;: ses morceaux sont là, sans quitter la grille.</p>
     <div class="monte" style="--rang:2"><ul class="points"><li>Des milliers d'albums sans ralentir</li><li>L'aperçu sans quitter la grille</li><li>Une lettre, et tu y es</li></ul></div>
+    <p class="texte suite monte">La première fois, ta musique se range toute seule&nbsp;: choisis le dossier, les albums tombent dans le bac un à un.</p>
+    <div class="scene large monte"><video class="boucle fondu" poster="boucles/affiches/premier.jpg" preload="none" muted loop playsinline aria-label="Le premier lancement : les pochettes tombent une à une dans le bac, puis « Ta collection est prête », avec le compte des albums en Hi-Res et en DSD"><source src="boucles/premier.mp4" type="video/mp4"></video></div>
+    <p class="texte suite monte">Choisis une lettre&nbsp;: le reste s’efface, ce que tu cherches reste en lumière.</p>
     <div class="scene large monte"><video class="boucle fondu" poster="boucles/affiches/lettre.jpg" preload="none" muted loop playsinline aria-label="La grille des albums : une lettre choisie en haut, les autres albums s’estompent, ceux de la lettre restent nets"><source src="boucles/lettre.mp4" type="video/mp4"></video></div>
   </section>
 
