@@ -86,7 +86,7 @@ Everything stays on your computer. Laïyana has no account, no tracking and no a
 
 Online lookups are optional and can be turned off in Settings. When they're on, only artist names, album titles and track titles are sent, to free and open services:
 
-- [MusicBrainz](https://musicbrainz.org), [Wikidata](https://www.wikidata.org), [Wikimedia Commons](https://commons.wikimedia.org) and [Cover Art Archive](https://coverartarchive.org) for credits, artist photos and missing covers
+- [MusicBrainz](https://musicbrainz.org), [Wikidata](https://www.wikidata.org), [Wikimedia Commons](https://commons.wikimedia.org) and [Cover Art Archive](https://coverartarchive.org) and [fanart.tv](https://fanart.tv) for credits, artist photos and missing covers
 - [Wikipedia](https://www.wikipedia.org) for biographies
 - [LRCLIB](https://lrclib.net) for synced lyrics, with [lyrics.ovh](https://lyrics.ovh) as a fallback
 - [Last.fm](https://www.last.fm), only if you connect your account: artist, title, album, length and time of each play
