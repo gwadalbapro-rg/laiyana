@@ -88,8 +88,8 @@
   .vive .qui { margin: 12px 0 0; color: rgba(255,255,255,.72); font-size: 15px; }
   .vive .paroles { --l: clamp(30px, 3vw, 40px); height: calc(var(--l) * 4); margin-top: 26px; overflow: hidden; -webkit-mask-image: linear-gradient(transparent, #000 22%, #000 70%, transparent); mask-image: linear-gradient(transparent, #000 22%, #000 70%, transparent); }
   .vive ol { margin: 0; padding: 0; list-style: none; animation: defile 12s linear infinite; }
-  /* Paroles en Wix Madefor Display 650, resserrée, comme dans l'app (7/12/2026 ; Mulish du 5 au 6/12, Rubik avant). */
-  .vive li { height: var(--l); line-height: var(--l); font-family: 'Wix Madefor Display Variable', 'Figtree Variable', system-ui, sans-serif; font-size: clamp(15px, 1.6vw, 21px); font-weight: 650; letter-spacing: -0.03em; word-spacing: 0.08em; color: #fff; opacity: .42; white-space: nowrap; animation: allume 12s linear infinite; }
+  /* Paroles en Nunito 750, comme dans l'app (8/12/2026 ; Wix Madefor Display le 7/12, Mulish du 5 au 6/12, Rubik avant). */
+  .vive li { height: var(--l); line-height: var(--l); font-family: 'Laiyana chiffres', 'Nunito Variable', 'Urbanist Variable', system-ui, sans-serif; font-size: clamp(15px, 1.6vw, 21px); font-weight: 750; letter-spacing: -0.01em; word-spacing: 0.04em; color: #fff; opacity: .42; white-space: nowrap; animation: allume 12s linear infinite; }
   @keyframes defile { 0%, 23% { transform: translateY(0); } 25%, 48% { transform: translateY(calc(var(--l) * -1)); } 50%, 73% { transform: translateY(calc(var(--l) * -2)); } 75%, 98% { transform: translateY(calc(var(--l) * -3)); } 100% { transform: translateY(calc(var(--l) * -4)); } }
   @keyframes allume { 0% { opacity: .42; } 2%, 23% { opacity: 1; } 25%, 100% { opacity: .42; } }
   .vive .signal { margin: 22px 0 0; font-size: 14px; font-weight: 800; color: #E9C77B; }
