@@ -10,7 +10,6 @@
 <link rel="icon" type="image/png" href="favicon-32.png">
 <style>
   @import url('polices/polices.css');
-  /* Le journal des versions (28/11/2026) : Berceuse comme le site ; une version par bloc, une capture pour la nouveauté marquante. */
   :root { --bg: #121110; --bg-2: #1b1a18; --bg-3: #232120; --text: #edeae4; --text-2: #a39f97; --brand: #cbbbff; --courbe: cubic-bezier(0.4, 0, 0.2, 1); --rayon: 18px; }
   * { box-sizing: border-box; margin: 0; }
   body { background: var(--bg); color: var(--text); font-family: 'Laiyana chiffres', 'Urbanist Variable', 'Figtree Variable', system-ui, sans-serif; font-size: 17px; line-height: 1.55; font-weight: 550; -webkit-font-smoothing: antialiased; }
@@ -30,7 +29,7 @@
 
   .version { padding: 56px 0; }
   .version + .version { padding-top: 24px; }
-  #v1-0-0 { padding-top: 32px; }
+  #v1-6-26 { padding-top: 32px; }
   .tete { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 18px; }
   .tete h2 { font-size: clamp(36px, 5vw, 56px); }
   .tete time { color: var(--text-2); font-size: 16px; }
@@ -44,6 +43,25 @@
   .merci { margin-top: 28px; color: var(--text-2); }
   .merci b { color: var(--text); }
   footer { padding: 48px 0 72px; color: var(--text-2); font-size: 15px; }
+  .frise { list-style: none; display: flex; flex-direction: row-reverse; justify-content: flex-end; margin: 40px 0 0 -60px; padding: 8px 0 8px 60px; overflow-x: auto; scrollbar-width: none; }
+  .frise li { flex: 0 0 210px; padding: 0 24px 0 0; }
+  .frise li::before { content: none; }
+  .frise li::after { content: ''; position: absolute; top: 6px; left: -204px; width: 210px; height: 1px; background: #4a4743; }
+  .frise li:last-child::after { left: -54px; width: 60px; background: linear-gradient(90deg, transparent, #4a4743); }
+  .frise a { display: block; position: relative; padding-top: 28px; text-decoration: none; }
+  .frise a::before { content: ''; position: absolute; z-index: 1; left: 0; top: 0; width: 12px; height: 12px; border-radius: 50%; background: var(--text); }
+  .frise b { display: block; font-family: 'Laiyana chiffres', 'Urbanist Variable', system-ui, sans-serif; font-weight: 700; font-size: 21px; }
+  .frise time { display: block; margin-top: 2px; color: var(--text-2); font-size: 14px; transition: color 180ms var(--courbe); }
+  .frise span { display: block; margin-top: 8px; font-size: 15px; line-height: 1.45; color: var(--text); }
+  .frise a:hover time { color: var(--text); }
+  @media (max-width: 640px) {
+    .frise { flex-direction: column; margin: 32px 0 0; padding: 0; overflow: visible; }
+    .frise li { flex: none; padding: 0 0 22px 30px; }
+    .frise li::after, .frise li:last-child::after { top: 14px; left: 5.5px; bottom: -6px; width: 1px; height: auto; background: #4a4743; }
+    .frise li:last-child::after { bottom: auto; height: 60px; background: linear-gradient(180deg, #4a4743, transparent); }
+    .frise a { padding-top: 0; }
+    .frise a::before { left: -30px; top: 6px; }
+  }
   @media (max-width: 640px) { header { padding-top: 48px; } }
 </style>
 </head>
@@ -57,11 +75,13 @@
   <header>
     <h1 class="display">Quoi de neuf</h1>
     <p class="sous">Chaque version de Laïyana, ce qui a été corrigé et ce qui a été amélioré. La plupart des corrections viennent de vos rapports.</p>
+    <ol class="frise" aria-label="Les versions, de la plus récente à la plus ancienne">
+      <li><a href="#v1-6-26"><b>1.6.26</b><time datetime="2026-12-14">14 décembre 2026</time><span>Première version publique, sur le Microsoft Store.</span></a></li>
+    </ol>
   </header>
 
-  <!-- 1.0.1 fondue dans la 1.0 (29/11/2026, sortie le 8 décembre) : la prochaine version s'ajoutera ici. -->
-  <section class="version" id="v1-0-0">
-    <div class="tete"><h2 class="display">1.0.0</h2><time datetime="2026-12-08">8 décembre 2026</time></div>
+    <section class="version" id="v1-6-26">
+    <div class="tete"><h2 class="display">1.6.26</h2><time datetime="2026-12-14">14 décembre 2026</time></div>
     <ul style="margin-top: 20px">
       <li>Première version publique, sur le Microsoft Store.</li>
     </ul>
