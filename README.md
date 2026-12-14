@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/boucles/affiches/en-lecture.jpg" width="820" alt="Now Playing: the cover, the spinning record and synced lyrics">
+  <img src="docs/captures/en-lecture.jpg" width="820" alt="Now Playing: the cover, the spinning record and synced lyrics">
 </p>
 
 ## Why
@@ -67,22 +67,19 @@ It's named after my little niece, Laïyana, who has been my biggest inspiration.
 ## Screenshots
 
 <p align="center">
-  <img src="docs/boucles/affiches/sleeve-scene.jpg" width="400" alt="Sleeve: a cover full size">
-  <img src="docs/boucles/affiches/chemin-du-signal-schema.jpg" width="400" alt="The signal path, from the file to the DAC: Bit-perfect">
+  <img src="docs/captures/sleeve.jpg" width="400" alt="Sleeve: a cover full size">
+  <img src="docs/captures/chemin-du-signal.jpg" width="400" alt="The signal path, from the file to the DAC">
 </p>
 <p align="center">
-  <img src="docs/captures/qualite.jpg" width="810" alt="The quality check: an 88.2 kHz album whose music stops at 20.8 kHz, next to a genuine Hi-Res file">
-</p>
-<p align="center">
-  <img src="docs/boucles/affiches/eclosion.jpg" width="400" alt="An artist's albums around their photo">
-  <img src="docs/captures/doublons.jpg" width="400" alt="Duplicates: 330 albums of lossy copies to send to the Recycle Bin">
+  <img src="docs/captures/collection.jpg" width="400" alt="The Library: your albums, A to Z">
+  <img src="docs/captures/flow.jpg" width="400" alt="Flow: your whole collection as a wall of covers">
 </p>
 
 More, with short videos, on [laiyana.app](https://laiyana.app).
 
 ## Privacy
 
-Everything stays on your computer. Laïyana has no account, no tracking and no analytics.
+Everything stays on your computer. Laïyana has no account, no ads and no tracking. The only counting possible is anonymous, and off by default.
 
 Online lookups are optional and can be turned off in Settings. When they're on, only artist names, album titles and track titles are sent, to free and open services:
 
@@ -98,13 +95,9 @@ Results are kept locally, so they work offline afterwards. Full details: [privac
 
 Windows 10 (1809 or later) or Windows 11, 64-bit.
 
-- **Microsoft Store** (signed by Microsoft, automatic updates): link coming at release
-- **Installer**: from the [Releases](https://github.com/gwadalbapro-rg/laiyana/releases) of this repository
+- **[Microsoft Store](https://apps.microsoft.com/detail/9N10WQ3F505S)**: free, signed by Microsoft, with automatic updates
 
 Mac: not yet, a Mac version is being considered.
-
-<!-- Until the installer is code-signed: -->
-The installer isn't code-signed yet, so Windows SmartScreen may warn you the first time: click **More info**, then **Run anyway**.
 
 ## Feedback
 
