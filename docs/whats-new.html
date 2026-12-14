@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What's new · Laïyana</title>
+<meta name="description" content="Every Laïyana release: what was fixed, what was improved.">
+<link rel="canonical" href="https://laiyana.app/whats-new.html">
+<link rel="alternate" hreflang="fr" href="https://laiyana.app/quoi-de-neuf.html">
+<link rel="alternate" hreflang="en" href="https://laiyana.app/whats-new.html">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="favicon-32.png">
+<style>
+  @import url('polices/polices.css');
+  :root { --bg: #121110; --bg-2: #1b1a18; --bg-3: #232120; --text: #edeae4; --text-2: #a39f97; --brand: #cbbbff; --courbe: cubic-bezier(0.4, 0, 0.2, 1); --rayon: 18px; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--bg); color: var(--text); font-family: 'Laiyana chiffres', 'Urbanist Variable', 'Figtree Variable', system-ui, sans-serif; font-size: 17px; line-height: 1.55; font-weight: 550; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .display { font-family: 'Urbanist Variable', system-ui, sans-serif; font-weight: 700; letter-spacing: -0.02em; line-height: 1.04; text-wrap: balance; }
+  .page { width: min(860px, calc(100vw - 32px)); margin: 0 auto; }
+  nav { display: flex; align-items: center; gap: 24px; padding: 14px 0; }
+  .marque { display: flex; align-items: center; gap: 10px; font-family: 'Figtree Variable', system-ui, sans-serif; font-weight: 700; font-size: 21px; letter-spacing: -0.01em; text-decoration: none; }
+  .marque img { width: 30px; height: 30px; border-radius: 8px; }
+  .retour { margin-left: auto; font-size: 15px; font-weight: 700; color: var(--text-2); text-decoration: none; transition: color 180ms var(--courbe); }
+  .retour:hover { color: var(--text); }
+  :focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; border-radius: 6px; }
+
+  header { padding: 72px 0 24px; }
+  h1 { font-size: clamp(40px, 6vw, 72px); }
+  .sous { margin-top: 18px; max-width: 560px; color: var(--text-2); font-size: clamp(17px, 1.6vw, 20px); }
+
+  .version { padding: 56px 0; }
+  .version + .version { padding-top: 24px; }
+  #v1-6-27 { padding-top: 32px; }
+  .tete { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 18px; }
+  .tete h2 { font-size: clamp(36px, 5vw, 56px); }
+  .tete time { color: var(--text-2); font-size: 16px; }
+  .capture { margin: 28px 0 8px; border-radius: var(--rayon); overflow: hidden; background: var(--bg-2); }
+  .capture img { display: block; width: 100%; height: auto; }
+  figcaption { padding: 12px 18px 14px; color: var(--text-2); font-size: 15px; }
+  h3 { margin: 32px 0 10px; font-family: 'Urbanist Variable', system-ui, sans-serif; font-weight: 700; font-size: 21px; }
+  ul { padding-left: 0; list-style: none; display: grid; gap: 10px; }
+  li { position: relative; padding-left: 22px; color: var(--text); }
+  li::before { content: ''; position: absolute; left: 2px; top: 0.72em; width: 6px; height: 6px; border-radius: 50%; background: var(--text-2); }
+  .merci { margin-top: 28px; color: var(--text-2); }
+  .merci b { color: var(--text); }
+  footer { padding: 48px 0 72px; color: var(--text-2); font-size: 15px; }
+  .frise { list-style: none; display: flex; flex-direction: row-reverse; justify-content: flex-end; margin: 40px 0 0 -60px; padding: 8px 0 8px 60px; overflow-x: auto; scrollbar-width: none; }
+  .frise li { flex: 0 0 210px; padding: 0 24px 0 0; }
+  .frise li::before { content: none; }
+  .frise li::after { content: ''; position: absolute; top: 6px; left: -204px; width: 210px; height: 1px; background: #4a4743; }
+  .frise li:last-child::after { left: -54px; width: 60px; background: linear-gradient(90deg, transparent, #4a4743); }
+  .frise a { display: block; position: relative; padding-top: 28px; text-decoration: none; }
+  .frise a::before { content: ''; position: absolute; z-index: 1; left: 0; top: 0; width: 12px; height: 12px; border-radius: 50%; background: var(--text); }
+  .frise b { display: block; font-family: 'Laiyana chiffres', 'Urbanist Variable', system-ui, sans-serif; font-weight: 700; font-size: 21px; }
+  .frise time { display: block; margin-top: 2px; color: var(--text-2); font-size: 14px; transition: color 180ms var(--courbe); }
+  .frise span { display: block; margin-top: 8px; font-size: 15px; line-height: 1.45; color: var(--text); }
+  .frise a:hover time { color: var(--text); }
+  @media (max-width: 640px) {
+    .frise { flex-direction: column; margin: 32px 0 0; padding: 0; overflow: visible; }
+    .frise li { flex: none; padding: 0 0 22px 30px; }
+    .frise li::after, .frise li:last-child::after { top: 14px; left: 5.5px; bottom: -6px; width: 1px; height: auto; background: #4a4743; }
+    .frise li:last-child::after { bottom: auto; height: 60px; background: linear-gradient(180deg, #4a4743, transparent); }
+    .frise a { padding-top: 0; }
+    .frise a::before { left: -30px; top: 6px; }
+  }
+  @media (max-width: 640px) { header { padding-top: 48px; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <nav>
+    <a class="marque" href="en.html"><img src="icone.png" alt="">laïyana</a>
+    <a class="retour" href="en.html">Back to the site</a>
+  </nav>
+
+  <header>
+    <h1 class="display">What's new</h1>
+    <p class="sous">Every Laïyana release, what was fixed and what was improved. Most fixes come from your reports.</p>
+    <ol class="frise" aria-label="Releases, newest first">
+      <li><a href="#v1-6-27"><b>1.6.27</b><time datetime="2026-12-14">December 14, 2026</time><span>Clearer Settings, normal mode on first launch.</span></a></li>
+      <li><a href="#v1-6-26"><b>1.6.26</b><time datetime="2026-12-14">December 14, 2026</time><span>First public release, on the Microsoft Store.</span></a></li>
+    </ol>
+  </header>
+
+    <section class="version" id="v1-6-27">
+    <div class="tete"><h2 class="display">1.6.27</h2><time datetime="2026-12-14">December 14, 2026</time></div>
+    <h3>Fixed</h3>
+    <ul>
+      <li>In Settings, the list of sections scrolls on small screens: “About” can be reached again.</li>
+      <li>Settings sections are grouped more clearly under “Upkeep” and “More”.</li>
+      <li>Clicking the logo takes you back to your Library.</li>
+      <li>On first launch, Laïyana plays in normal mode, alongside your other apps; Studio mode is one click away in the player bar.</li>
+    </ul>
+  </section>
+
+  <section class="version" id="v1-6-26">
+    <div class="tete"><h2 class="display">1.6.26</h2><time datetime="2026-12-14">December 14, 2026</time></div>
+    <ul style="margin-top: 20px">
+      <li>First public release, on the Microsoft Store.</li>
+    </ul>
+  </section>
+
+  <footer>A problem? In the app, Ctrl + Shift + R copies a report: paste it in an email to contact@laiyana.app.</footer>
+</div>
+</body>
+</html>
