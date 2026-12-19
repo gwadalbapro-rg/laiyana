@@ -31,7 +31,7 @@
 
   .version { padding: 56px 0; }
   .version + .version { padding-top: 24px; }
-  #v1-6-28 { padding-top: 32px; }
+  #v1-6-30 { padding-top: 32px; }
   .tete { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 18px; }
   .tete h2 { font-size: clamp(36px, 5vw, 56px); }
   .tete time { color: var(--text-2); font-size: 16px; }
@@ -45,7 +45,7 @@
   .merci { margin-top: 28px; color: var(--text-2); }
   .merci b { color: var(--text); }
   footer { padding: 48px 0 72px; color: var(--text-2); font-size: 15px; }
-  .frise { list-style: none; display: flex; flex-direction: row-reverse; justify-content: flex-end; margin: 40px 0 0 -60px; padding: 8px 0 8px 60px; overflow-x: auto; scrollbar-width: none; }
+  .frise { list-style: none; display: flex; flex-direction: row-reverse; justify-content: flex-start; margin: 40px 0 0 -60px; padding: 8px 0 8px 60px; overflow-x: auto; scrollbar-width: none; -webkit-mask-image: linear-gradient(90deg, transparent, #000 60px); mask-image: linear-gradient(90deg, transparent, #000 60px); }
   .frise li { flex: 0 0 210px; padding: 0 24px 0 0; }
   .frise li::before { content: none; }
   .frise li::after { content: ''; position: absolute; top: 6px; left: -204px; width: 210px; height: 1px; background: #4a4743; }
@@ -57,7 +57,7 @@
   .frise span { display: block; margin-top: 8px; font-size: 15px; line-height: 1.45; color: var(--text); }
   .frise a:hover time { color: var(--text); }
   @media (max-width: 640px) {
-    .frise { flex-direction: column; margin: 32px 0 0; padding: 0; overflow: visible; }
+    .frise { flex-direction: column; margin: 32px 0 0; padding: 0; overflow: visible; -webkit-mask-image: none; mask-image: none; }
     .frise li { flex: none; padding: 0 0 22px 30px; }
     .frise li::after, .frise li:last-child::after { top: 14px; left: 5.5px; bottom: -6px; width: 1px; height: auto; background: #4a4743; }
     .frise li:last-child::after { bottom: auto; height: 60px; background: linear-gradient(180deg, #4a4743, transparent); }
@@ -78,13 +78,40 @@
     <h1 class="display">What's new</h1>
     <p class="sous">Every Laïyana release, what was fixed and what was improved. Most fixes come from your reports.</p>
     <ol class="frise" aria-label="Releases, newest first">
+      <li><a href="#v1-6-30"><b>1.6.30</b><time datetime="2026-12-19">December 19, 2026</time><span>Cover fade in Now playing, gentler Booklets, search opens higher.</span></a></li>
+      <li><a href="#v1-6-29"><b>1.6.29</b><time datetime="2026-12-15">December 15, 2026</time><span>The vinyl redesigned: blacker, true to an LP.</span></a></li>
       <li><a href="#v1-6-28"><b>1.6.28</b><time datetime="2026-12-14">December 14, 2026</time><span>Smoother album opening, stories and biographies that unfold gently.</span></a></li>
       <li><a href="#v1-6-27"><b>1.6.27</b><time datetime="2026-12-14">December 14, 2026</time><span>Clearer Settings, normal mode on first launch.</span></a></li>
       <li><a href="#v1-6-26"><b>1.6.26</b><time datetime="2026-12-14">December 14, 2026</time><span>First public release, on the Microsoft Store.</span></a></li>
     </ol>
   </header>
 
-    <section class="version" id="v1-6-28">
+    <section class="version" id="v1-6-30">
+    <div class="tete"><h2 class="display">1.6.30</h2><time datetime="2026-12-19">December 19, 2026</time></div>
+    <h3>Fixed</h3>
+    <ul>
+      <li>In Now playing, the cover changes with a short fade, with no double image, and the record no longer pretends to slide back in.</li>
+      <li>In Sleeve, the cover’s shadow is softer: no more dark frame around it.</li>
+      <li>In Booklets, closing a booklet sets its cover back in place in one motion.</li>
+      <li>In Library › Artists, coming back from another tab, names no longer show through the letter bar.</li>
+      <li>In Booklets, in full screen, Esc closes the stack or booklet without leaving full screen.</li>
+      <li>Search opens higher, with more room for results.</li>
+    </ul>
+  </section>
+
+  <section class="version" id="v1-6-29">
+    <div class="tete"><h2 class="display">1.6.29</h2><time datetime="2026-12-15">December 15, 2026</time></div>
+    <h3>New</h3>
+    <ul>
+      <li>The vinyl has been redesigned, in Now playing and in Flow: blacker, with the true proportions of an LP, gaps between the tracks and a light that stays put while it spins.</li>
+    </ul>
+    <h3>Fixed</h3>
+    <ul>
+      <li>In Now playing, opening the signal path no longer hides the bottom of the screen.</li>
+    </ul>
+  </section>
+
+  <section class="version" id="v1-6-28">
     <div class="tete"><h2 class="display">1.6.28</h2><time datetime="2026-12-14">December 14, 2026</time></div>
     <h3>Fixed</h3>
     <ul>

@@ -31,7 +31,7 @@
 
   .version { padding: 56px 0; }
   .version + .version { padding-top: 24px; }
-  #v1-6-28 { padding-top: 32px; }
+  #v1-6-30 { padding-top: 32px; }
   .tete { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 18px; }
   .tete h2 { font-size: clamp(36px, 5vw, 56px); }
   .tete time { color: var(--text-2); font-size: 16px; }
@@ -45,7 +45,7 @@
   .merci { margin-top: 28px; color: var(--text-2); }
   .merci b { color: var(--text); }
   footer { padding: 48px 0 72px; color: var(--text-2); font-size: 15px; }
-  .frise { list-style: none; display: flex; flex-direction: row-reverse; justify-content: flex-end; margin: 40px 0 0 -60px; padding: 8px 0 8px 60px; overflow-x: auto; scrollbar-width: none; }
+  .frise { list-style: none; display: flex; flex-direction: row-reverse; justify-content: flex-start; margin: 40px 0 0 -60px; padding: 8px 0 8px 60px; overflow-x: auto; scrollbar-width: none; -webkit-mask-image: linear-gradient(90deg, transparent, #000 60px); mask-image: linear-gradient(90deg, transparent, #000 60px); }
   .frise li { flex: 0 0 210px; padding: 0 24px 0 0; }
   .frise li::before { content: none; }
   .frise li::after { content: ''; position: absolute; top: 6px; left: -204px; width: 210px; height: 1px; background: #4a4743; }
@@ -57,7 +57,7 @@
   .frise span { display: block; margin-top: 8px; font-size: 15px; line-height: 1.45; color: var(--text); }
   .frise a:hover time { color: var(--text); }
   @media (max-width: 640px) {
-    .frise { flex-direction: column; margin: 32px 0 0; padding: 0; overflow: visible; }
+    .frise { flex-direction: column; margin: 32px 0 0; padding: 0; overflow: visible; -webkit-mask-image: none; mask-image: none; }
     .frise li { flex: none; padding: 0 0 22px 30px; }
     .frise li::after, .frise li:last-child::after { top: 14px; left: 5.5px; bottom: -6px; width: 1px; height: auto; background: #4a4743; }
     .frise li:last-child::after { bottom: auto; height: 60px; background: linear-gradient(180deg, #4a4743, transparent); }
@@ -78,13 +78,40 @@
     <h1 class="display">Quoi de neuf</h1>
     <p class="sous">Chaque version de Laïyana, ce qui a été corrigé et ce qui a été amélioré. La plupart des corrections viennent de vos rapports.</p>
     <ol class="frise" aria-label="Les versions, de la plus récente à la plus ancienne">
+      <li><a href="#v1-6-30"><b>1.6.30</b><time datetime="2026-12-19">19 décembre 2026</time><span>Pochette en fondu dans En lecture, Livrets plus doux, recherche plus haute.</span></a></li>
+      <li><a href="#v1-6-29"><b>1.6.29</b><time datetime="2026-12-15">15 décembre 2026</time><span>Le vinyle redessiné : plus noir, aux vraies proportions.</span></a></li>
       <li><a href="#v1-6-28"><b>1.6.28</b><time datetime="2026-12-14">14 décembre 2026</time><span>Albums plus fluides à l’ouverture, histoires et biographies en douceur.</span></a></li>
       <li><a href="#v1-6-27"><b>1.6.27</b><time datetime="2026-12-14">14 décembre 2026</time><span>Réglages plus clairs, mode normal au premier lancement.</span></a></li>
       <li><a href="#v1-6-26"><b>1.6.26</b><time datetime="2026-12-14">14 décembre 2026</time><span>Première version publique, sur le Microsoft Store.</span></a></li>
     </ol>
   </header>
 
-    <section class="version" id="v1-6-28">
+    <section class="version" id="v1-6-30">
+    <div class="tete"><h2 class="display">1.6.30</h2><time datetime="2026-12-19">19 décembre 2026</time></div>
+    <h3>Corrigé</h3>
+    <ul>
+      <li>Dans En lecture, la pochette change d’un fondu court, sans double image, et le disque ne fait plus mine de rentrer.</li>
+      <li>Dans Sleeve, l’ombre de la pochette est plus douce : plus de cadre sombre autour.</li>
+      <li>Dans Livrets, un livret refermé repose sa pochette à sa place d’un seul geste.</li>
+      <li>Dans Collection › Artistes, au retour d’un autre onglet, les noms ne se voient plus sous la barre des lettres.</li>
+      <li>Dans Livrets, en plein écran, Échap referme la pile ou le livret sans quitter le plein écran.</li>
+      <li>La recherche s’ouvre plus haut, avec plus de place pour les résultats.</li>
+    </ul>
+  </section>
+
+  <section class="version" id="v1-6-29">
+    <div class="tete"><h2 class="display">1.6.29</h2><time datetime="2026-12-15">15 décembre 2026</time></div>
+    <h3>Nouveau</h3>
+    <ul>
+      <li>Le vinyle est redessiné, dans En lecture comme dans le Flow : plus noir, aux vraies proportions d’un 33 tours, avec ses plages entre les morceaux et une lumière qui reste en place pendant qu’il tourne.</li>
+    </ul>
+    <h3>Corrigé</h3>
+    <ul>
+      <li>Dans En lecture, ouvrir le chemin du signal ne cache plus le bas de l’écran.</li>
+    </ul>
+  </section>
+
+  <section class="version" id="v1-6-28">
     <div class="tete"><h2 class="display">1.6.28</h2><time datetime="2026-12-14">14 décembre 2026</time></div>
     <h3>Corrigé</h3>
     <ul>
