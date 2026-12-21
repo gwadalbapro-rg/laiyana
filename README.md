@@ -74,6 +74,10 @@ It's named after my little niece, Laïyana, who has been my biggest inspiration.
   <img src="docs/captures/collection.jpg" width="400" alt="The Library: your albums, A to Z">
   <img src="docs/captures/flow.jpg" width="400" alt="Flow: your whole collection as a wall of covers">
 </p>
+<p align="center">
+  <img src="docs/captures/artiste.jpg" width="400" alt="An artist page, with your own listening stats">
+  <img src="docs/captures/livret.jpg" width="400" alt="Booklets: a scanned booklet, read full size">
+</p>
 
 More, with short videos, on [laiyana.app](https://laiyana.app).
 
