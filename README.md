@@ -62,7 +62,7 @@ It's named after my little niece, Laïyana, who has been my biggest inspiration.
 
 - **Opens your files**: double-click a FLAC or MP3 in File Explorer and it plays, even if Laïyana is already open. Audio files get their own icon.
 - **Media keys** and the Windows media overlay, playback buttons under the taskbar preview, an optional tray icon and start with Windows.
-- English and French, following your Windows language.
+- English and French, plus Spanish in beta, following your Windows language.
 
 ## Screenshots
 
