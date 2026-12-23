@@ -25,7 +25,7 @@
   :root { --bg: #121110; --bg-2: #1b1a18; --bg-3: #232120; --text: #edeae4; --text-2: #a39f97; --brand: #cbbbff; --courbe: cubic-bezier(0.4, 0, 0.2, 1); --rayon: 18px; }
   * { box-sizing: border-box; margin: 0; }
   html { scroll-behavior: smooth; scroll-padding-top: 76px; }
-  body { background: var(--bg); color: var(--text); font-family: 'Laiyana chiffres', 'Urbanist Variable', 'Figtree Variable', system-ui, sans-serif; font-size: 17px; line-height: 1.55; font-weight: 500; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+  body { background: var(--bg); color: var(--text); font-family: 'Laiyana chiffres', 'Urbanist Variable', 'Figtree Variable', system-ui, sans-serif; font-size: 17px; line-height: 1.55; font-weight: 450; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
   a { color: inherit; }
   .display { font-family: 'Laiyana chiffres', 'Urbanist Variable', system-ui, sans-serif; font-weight: 700; letter-spacing: -0.02em; line-height: 1.04; text-wrap: balance; }
   .page { width: min(1180px, calc(100vw - 48px)); margin: 0 auto; }
@@ -48,8 +48,8 @@
   .hero { position: relative; isolation: isolate; }
   .hero::before { content: ''; position: absolute; z-index: -1; left: 50%; top: 28px; width: min(560px, 90vw); aspect-ratio: 1; transform: translateX(-50%); background: url(logo-fond.svg) center / contain no-repeat; opacity: 0.08; pointer-events: none; }
   .sous { margin: 26px auto 0; max-width: 620px; color: var(--text-2); font-size: clamp(17px, 1.6vw, 21px); text-wrap: balance; }
-  .hero .sous { font-family: 'Nunito Variable', system-ui, sans-serif; font-weight: 600; letter-spacing: -0.01em; word-spacing: 0.04em; }
-  .liens a:not(.bouton) { font-family: 'Nunito Variable', system-ui, sans-serif; font-weight: 600; }
+  .hero .sous { font-family: 'Nunito Variable', system-ui, sans-serif; font-weight: 500; letter-spacing: -0.01em; word-spacing: 0.04em; }
+  .liens a:not(.bouton) { font-family: 'Nunito Variable', system-ui, sans-serif; font-weight: 500; }
   .actions { display: grid; justify-items: center; gap: 12px; margin-top: 38px; }
   .store { display: inline-flex; align-items: center; gap: 14px; padding: 13px 24px 13px 20px; border-radius: 16px; background: var(--text); color: #121110; text-decoration: none; font-weight: 800; font-size: 19px; line-height: 1.15; text-align: left; transition: transform 180ms var(--courbe); }
   .store:active { transform: scale(0.97); }
@@ -94,11 +94,11 @@
   .chapitre { padding: 200px 0 0; text-align: center; }
   .chapitre h2 { font-size: clamp(34px, 4.6vw, 62px); }
   .chapitre .texte { margin: 22px auto 0; max-width: 680px; color: var(--text-2); text-wrap: pretty; }
-  .points { margin: 18px auto 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 22px; font-size: 15px; font-weight: 600; }
+  .points { margin: 18px auto 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 22px; font-size: 15px; font-weight: 550; }
   .chapitre .scene { width: min(1040px, 100%); margin: 64px auto 0; }
   .chapitre .scene.large { width: min(1180px, 100%); }
   .chapitre .scene.bac { width: min(760px, 100%); }
-  .chapitre .texte.suite { margin-top: 140px; color: var(--text); font-weight: 600; font-size: 19px; }
+  .chapitre .texte.suite { margin-top: 140px; color: var(--text); font-weight: 550; font-size: 19px; }
   .chapitre .texte.suite + .scene { margin-top: 36px; }
 
   .sleeve { --cote: min(480px, calc(100vw - 48px)); --rx: 0deg; --ry: 0deg; position: relative; width: var(--cote); aspect-ratio: 1; margin: 64px auto 0; touch-action: pan-y; }
