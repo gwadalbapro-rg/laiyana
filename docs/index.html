@@ -1,24 +1,26 @@
 <!doctype html>
-<html lang="fr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
+<script>try{const i=document.referrer.startsWith(location.origin+'/');if(i)localStorage.setItem('langue','en');else if(/^fr\b/i.test(navigator.language)&&localStorage.getItem('langue')!=='en')location.replace('fr.html'+location.search+location.hash)}catch{}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Laïyana · le lecteur de musique pour Windows, bit-perfect quand tu le veux</title>
-<meta name="description" content="Laïyana, le lecteur de musique pour Windows qui te montre ce que tu entends : lecture bit-perfect (WASAPI exclusif, ASIO, DSD) ou réglée à ton goût, paroles synchronisées, pochettes et livrets en grand. Gratuit, sans compte, sans publicité.">
+<title>Laïyana · the music player for Windows, bit-perfect when you want it</title>
+<meta name="description" content="Laïyana, the music player for Windows that shows you what you are hearing: bit-perfect playback (WASAPI exclusive, ASIO, DSD) or tuned to your taste, synced lyrics, full-size covers and booklets. Free, no account, no ads.">
 <link rel="canonical" href="https://laiyana.app/">
-<link rel="alternate" hreflang="fr" href="https://laiyana.app/">
-<link rel="alternate" hreflang="en" href="https://laiyana.app/en.html">
+<link rel="alternate" hreflang="fr" href="https://laiyana.app/fr.html">
+<link rel="alternate" hreflang="en" href="https://laiyana.app/">
+<link rel="alternate" hreflang="x-default" href="https://laiyana.app/">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="favicon-32.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Laïyana">
 <meta property="og:url" content="https://laiyana.app/">
-<meta property="og:title" content="Laïyana · le lecteur de musique pour Windows, bit-perfect quand tu le veux">
-<meta property="og:description" content="Redécouvre ta musique. Gratuit, sans compte, sans publicité.">
-<meta property="og:image" content="https://laiyana.app/apercu-partage-fr.jpg">
+<meta property="og:title" content="Laïyana · the music player for Windows, bit-perfect when you want it">
+<meta property="og:description" content="Rediscover your music. Free, no account, no ads.">
+<meta property="og:image" content="https://laiyana.app/apercu-partage-en.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:locale" content="fr_FR">
+<meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <style>
   @import url('polices/polices.css');
@@ -242,32 +244,32 @@
 <div class="page">
   <nav>
     <a class="marque" href="#"><img src="icone.png" alt="">laïyana</a>
-    <div class="liens"><a href="#ecoute">L'écoute</a><a href="#objet">L'objet</a><a href="#son">Le son</a><a href="#collection">La collection</a><a href="#offres">Gratuit et Pro</a><a href="#questions">Questions</a><a href="quoi-de-neuf.html">Quoi de neuf</a><a class="bouton" href="#telecharger">Télécharger</a></div>
-    <span class="langue"><b>FR</b> · <a href="en.html">EN</a></span>
+    <div class="liens"><a href="#ecoute">Listening</a><a href="#objet">The object</a><a href="#son">Sound</a><a href="#collection">Collection</a><a href="#offres">Free and Pro</a><a href="#questions">Questions</a><a href="whats-new.html">What's new</a><a class="bouton" href="#telecharger">Download</a></div>
+    <span class="langue"><b>EN</b> · <a href="fr.html">FR</a></span>
   </nav>
 
   <header class="hero">
-    <h1 class="display monte">Redécouvre ta&nbsp;musique</h1>
-    <p class="sous monte" style="--rang:1">Pas besoin de t’y connaître&nbsp;: Laïyana t’explique ce que tu entends, et te rend le plaisir du disque qu’on tient en main&nbsp;: la pochette, le livret, le vinyle qui tourne.</p>
+    <h1 class="display monte">Rediscover your&nbsp;music</h1>
+    <p class="sous monte" style="--rang:1">No expertise needed: Laïyana explains what you’re hearing, and brings back the joy of a record in your hands: the sleeve, the booklet, the spinning vinyl.</p>
     <div class="actions monte" style="--rang:2" id="telecharger">
-      <a class="store" href="https://apps.microsoft.com/detail/9N10WQ3F505S"><span class="fen"><i></i><i></i><i></i><i></i></span><span><small>Obtenir sur le</small>Microsoft Store</span></a>
-      <span class="note">Pour Windows 10 et 11</span>
+      <a class="store" href="https://apps.microsoft.com/detail/9N10WQ3F505S"><span class="fen"><i></i><i></i><i></i><i></i></span><span><small>Get it from the</small>Microsoft Store</span></a>
+      <span class="note">For Windows 10 and 11</span>
     </div>
-    <p class="faits monte" style="--rang:2">Gratuit · sans&nbsp;compte · sans&nbsp;publicité</p>
-    <div class="scene monte"><video class="boucle fondu" poster="boucles/affiches/flow.jpg" preload="none" muted loop playsinline aria-label="Le Flow : les pochettes défilent en plein écran, le vinyle sort par le haut de celle du centre, qui se retourne sur ses morceaux"><source src="boucles/flow.mp4" type="video/mp4"></video></div>
+    <p class="faits monte" style="--rang:2">Free · no&nbsp;account · no&nbsp;ads</p>
+    <div class="scene monte"><video class="boucle fondu" poster="boucles/affiches/flow.jpg" preload="none" muted loop playsinline aria-label="Flow: covers scroll full screen, the vinyl rises from the centre one, which flips over to its tracks"><source src="boucles/flow.mp4" type="video/mp4"></video></div>
   </header>
 
   <section class="philo">
-    <p class="display monte">Le chemin du signal ne ment jamais.</p>
-    <p class="display monte" style="--rang:1">Ta collection reste sur ton PC.</p>
-    <p class="display monte" style="--rang:2">Tes disques redeviennent des objets.</p>
+    <p class="display monte">The signal path never lies.</p>
+    <p class="display monte" style="--rang:1">Your collection stays on your PC.</p>
+    <p class="display monte" style="--rang:2">Your records become objects again.</p>
   </section>
 
   <section class="chapitre" id="ecoute">
-    <h2 class="display monte">Les paroles,<br>et le vinyle qui tourne</h2>
-    <p class="texte monte" style="--rang:1">Pendant l'écoute, la pochette prend toute la place, le vinyle en sort et tourne, les paroles défilent en rythme. Un geste de la souris et tout revient.</p>
-    <div class="monte" style="--rang:2"><ul class="points"><li>Paroles synchronisées</li><li>Crédits&nbsp;: production, mixage, invités</li><li>Le chemin du signal en un clic</li></ul></div>
-    <div class="monte"><div class="vive" role="img" aria-label="L'écran En lecture : la pochette, le vinyle qui sort et tourne, les paroles synchronisées">
+    <h2 class="display monte">Lyrics,<br>and the vinyl spinning</h2>
+    <p class="texte monte" style="--rang:1">While you listen, the cover takes the whole screen, the vinyl slides out and spins, lyrics scroll in time. Move the mouse and everything comes back.</p>
+    <div class="monte" style="--rang:2"><ul class="points"><li>Synced lyrics</li><li>Credits: production, mixing, guests</li><li>The signal path in one click</li></ul></div>
+    <div class="monte"><div class="vive" role="img" aria-label="The Now Playing screen: the cover, the vinyl sliding out and spinning, synced lyrics">
       <div class="disque"><div class="vinyle"><div class="rond"></div></div><img src="ecoute-pixel.jpg" alt="" width="800" height="800" loading="lazy"></div>
       <div><h3>Hyrule</h3><p class="qui">Zedor · Pixel</p><div class="paroles"><ol aria-hidden="true"><li style="animation-delay:-3s">Talent si pur</li><li style="animation-delay:-0s">Cousin j’viens du royaume d’Hyrule</li><li style="animation-delay:-9s">Mon corps titube</li><li style="animation-delay:-6s">Pour les uet’ une balle j’en tire une</li><li style="animation-delay:-3s">Talent si pur</li><li style="animation-delay:-0s">Cousin j’viens du royaume d’Hyrule</li><li style="animation-delay:-9s">Mon corps titube</li><li style="animation-delay:-6s">Pour les uet’ une balle j’en tire une</li></ol></div>
       <p class="signal">Hi-Res 96 kHz · 24 bits <span>·</span> Bit-perfect</p></div>
@@ -275,11 +277,11 @@
   </section>
 
   <section class="chapitre" id="objet">
-    <h2 class="display monte">Tes disques,<br>comme en main</h2>
-    <p class="texte monte" style="--rang:1">Avec Sleeve, la pochette s'ouvre en grand, penche sous ta main et se retourne sur son dos. Son livret se feuillette page par page, directement dans l'app&nbsp;: Laïyana trouve tout seul les scans et les PDF rangés avec ta musique. Et dans le Flow, ta collection défile comme dans un bac de disquaire.</p>
-    <div class="monte" style="--rang:2"><ul class="points"><li>La pochette en grand, inclinée comme en main</li><li>Tes livrets, images ou PDF, feuilletés dans l'app</li><li>Le Flow, en plein écran</li></ul></div>
+    <h2 class="display monte">Your records,<br>as if in your hands</h2>
+    <p class="texte monte" style="--rang:1">With Sleeve, the cover opens full size, tilts under your hand and flips over to its back. Its booklet turns page by page, right in the app: Laïyana finds the scans and PDFs stored with your music on its own. And in Flow, your collection scrolls like a record shop crate.</p>
+    <div class="monte" style="--rang:2"><ul class="points"><li>The cover full size, tilted as if held</li><li>Your booklets, scans or PDF, right in the app</li><li>Flow, full screen</li></ul></div>
     <div class="monte">
-      <div class="sleeve calme" id="sleeve" role="img" aria-label="La pochette de « Pixel », de Zedor, en grand : elle penche sous le curseur et se retourne sur son dos, où sont ses six titres">
+      <div class="sleeve calme" id="sleeve" role="img" aria-label="The cover of “Pixel” by Zedor, full size: it tilts under the pointer and flips over to its back, with its six tracks">
         <div class="sl-ombre"></div>
         <div class="sl-disque">
           <div class="sl-face sl-recto"><img src="sleeve-recto-800.jpg" width="800" height="800" alt="" draggable="false"></div>
@@ -287,97 +289,97 @@
         </div>
       </div>
       <div class="sl-pied">
-        <button class="bouton sl-retourner" type="button" data-retourner="Retourner" data-revenir="Revenir à la face">Retourner</button>
-        <span class="note"><span class="aide-souris">Passe la souris dessus, puis retourne-la.</span><span class="aide-tel">Touche-la pour la retourner.</span></span>
+        <button class="bouton sl-retourner" type="button" data-retourner="Flip" data-revenir="Back to the front">Flip</button>
+        <span class="note"><span class="aide-souris">Move the mouse over it, then flip it.</span><span class="aide-tel">Tap it to flip it.</span></span>
       </div>
     </div>
   </section>
 
   <section class="chapitre" id="son">
-    <h2 class="display monte">Bit-perfect,<br>et il te le prouve</h2>
-    <p class="texte monte" style="--rang:1">En mode studio, Laïyana parle directement à ta carte son ou à ton DAC, sans passer par le mélangeur de Windows. Le chemin du signal te montre chaque étape, du fichier à ta carte, et ne dit «&#8239;Bit-perfect&#8239;» que si rien n'a touché au son.</p>
-    <div class="monte" style="--rang:2"><ul class="points"><li>WASAPI exclusif et ASIO</li><li>DSD en DoP</li><li>Rééchantillonnage soigné si besoin</li></ul></div>
-    <div class="signal monte" id="signal" role="group" aria-label="Le chemin du signal, du fichier à la carte son : ses étapes changent selon le mode choisi" data-textes="{&quot;fichier&quot;: [&quot;Fichier&quot;, &quot;FLAC · 96 kHz · 24 bits&quot;], &quot;decodage&quot;: [&quot;Décodage&quot;, &quot;FLAC vers PCM 24 bits, sans perte&quot;], &quot;mixeur&quot;: [&quot;Mixeur Windows&quot;, &quot;Rééchantillonné par Windows, de 96 kHz à 48 kHz&quot;], &quot;egaliseur&quot;: [&quot;Égaliseur&quot;, &quot;Courbe réglée, 3,0 dB de marge&quot;], &quot;volume&quot;: [&quot;Volume&quot;, &quot;Volume logiciel neutre (100 %)&quot;], &quot;sortie_n&quot;: [&quot;Sortie&quot;, &quot;Mode partagé · DAC USB&quot;], &quot;sortie_s&quot;: [&quot;Sortie&quot;, &quot;WASAPI exclusif · DAC USB&quot;], &quot;intact&quot;: &quot;Bit-perfect&quot;, &quot;normal&quot;: [&quot;Mode normal&quot;, &quot;Windows mélange et rééchantillonne le son.&quot;], &quot;reglage&quot;: [&quot;Égaliseur&quot;, &quot;L'égaliseur change le son, à ta demande.&quot;]}">
+    <h2 class="display monte">Bit-perfect,<br>and it proves it</h2>
+    <p class="texte monte" style="--rang:1">In studio mode, Laïyana talks straight to your sound card or DAC, bypassing the Windows mixer. The signal path shows every step, from the file to your card, and only says “Bit-perfect” when nothing has touched the sound.</p>
+    <div class="monte" style="--rang:2"><ul class="points"><li>WASAPI exclusive and ASIO</li><li>DSD over DoP</li><li>Careful resampling when needed</li></ul></div>
+    <div class="signal monte" id="signal" role="group" aria-label="The signal path, from the file to the sound card: its steps change with the chosen mode" data-textes="{&quot;fichier&quot;: [&quot;File&quot;, &quot;FLAC · 96 kHz · 24-bit&quot;], &quot;decodage&quot;: [&quot;Decoding&quot;, &quot;FLAC to 24-bit PCM, lossless&quot;], &quot;mixeur&quot;: [&quot;Windows mixer&quot;, &quot;Resampled by Windows, from 96 kHz to 48 kHz&quot;], &quot;egaliseur&quot;: [&quot;Equalizer&quot;, &quot;Custom curve, 3.0 dB headroom&quot;], &quot;volume&quot;: [&quot;Volume&quot;, &quot;Software volume neutral (100%)&quot;], &quot;sortie_n&quot;: [&quot;Output&quot;, &quot;Shared mode · USB DAC&quot;], &quot;sortie_s&quot;: [&quot;Output&quot;, &quot;WASAPI exclusive · USB DAC&quot;], &quot;intact&quot;: &quot;Bit-perfect&quot;, &quot;normal&quot;: [&quot;Normal mode&quot;, &quot;Windows mixes and resamples the sound.&quot;], &quot;reglage&quot;: [&quot;Equalizer&quot;, &quot;The equalizer changes the sound, at your request.&quot;]}">
       <div class="sig-reglages">
         <div class="sig-modes"><button type="button" data-mode="normal" aria-pressed="true">Normal</button><button type="button" data-mode="studio" aria-pressed="false">Studio</button></div>
-        <button class="sig-eq" type="button" aria-pressed="false">Égaliseur</button>
+        <button class="sig-eq" type="button" aria-pressed="false">Equalizer</button>
       </div>
       <ol class="sig-etapes"></ol>
       <p class="sig-verdict" aria-live="polite"></p>
-      <span class="note">Change de mode, allume l’égaliseur : le chemin dit toujours ce qui se passe.</span>
+      <span class="note">Switch modes, turn the equalizer on: the path always says what is happening.</span>
     </div>
   </section>
 
   <section class="chapitre" id="collection">
-    <h2 class="display monte">Toute ta collection,<br>d'un coup d'œil</h2>
-    <p class="texte monte" style="--rang:1">Tes albums en grille, les pochettes d'abord. Un clic sur l'un d'eux ouvre son aperçu sur place, aux couleurs de sa pochette&nbsp;: ses morceaux sont là, sans quitter la grille.</p>
-    <div class="monte" style="--rang:2"><ul class="points"><li>Des milliers d'albums sans ralentir</li><li>L'aperçu sans quitter la grille</li><li>Une lettre, et tu y es</li></ul></div>
-    <div class="scene large monte"><video class="boucle fondu" poster="boucles/affiches/collection.jpg" preload="none" muted loop playsinline aria-label="La collection : la grille des albums, un clic ouvre l'aperçu d'un album"><source src="boucles/collection.mp4" type="video/mp4"></video></div>
-    <p class="texte suite monte">Choisis une lettre&nbsp;: le reste s’efface, ce que tu cherches reste en lumière.</p>
-    <div class="scene large monte"><video class="boucle fondu" poster="boucles/affiches/lettre.jpg" preload="none" muted loop playsinline aria-label="La grille des albums : une lettre choisie en haut, les autres albums s’estompent, ceux de la lettre restent nets"><source src="boucles/lettre.mp4" type="video/mp4"></video></div>
-    <p class="texte suite monte">La première fois, ta musique se range toute seule&nbsp;: choisis le dossier, les albums tombent dans le bac un à un.</p>
-    <div class="scene bac monte"><video class="boucle fondu" poster="boucles/affiches/premier.jpg" preload="none" muted loop playsinline aria-label="Le premier lancement : les pochettes tombent une à une dans le bac, puis « Ta collection est prête », avec le compte des albums en Hi-Res et en DSD"><source src="boucles/premier.mp4" type="video/mp4"></video></div>
+    <h2 class="display monte">Your whole collection,<br>at a glance</h2>
+    <p class="texte monte" style="--rang:1">Your albums in a grid, covers first. Click one and its preview opens in place, in the colours of its cover: its tracks are right there, without leaving the grid.</p>
+    <div class="monte" style="--rang:2"><ul class="points"><li>Thousands of albums without slowing down</li><li>Preview without leaving the grid</li><li>One letter, and you are there</li></ul></div>
+    <div class="scene large monte"><video class="boucle fondu" poster="boucles/affiches/collection.jpg" preload="none" muted loop playsinline aria-label="The collection: the album grid, one click opens an album preview"><source src="boucles/collection.mp4" type="video/mp4"></video></div>
+    <p class="texte suite monte">Pick a letter: everything else fades, what you’re looking for stays in the light.</p>
+    <div class="scene large monte"><video class="boucle fondu" poster="boucles/affiches/lettre.jpg" preload="none" muted loop playsinline aria-label="The album grid: a letter picked at the top, the other albums fade, those of the letter stay sharp"><source src="boucles/lettre.mp4" type="video/mp4"></video></div>
+    <p class="texte suite monte">The first time, your music sorts itself: pick the folder, and the albums drop into the crate one by one.</p>
+    <div class="scene bac monte"><video class="boucle fondu" poster="boucles/affiches/premier-en.jpg" preload="none" muted loop playsinline aria-label="First launch: the covers drop one by one into the crate, then “Your collection is ready”, with the count of Hi-Res and DSD albums"><source src="boucles/premier-en.mp4" type="video/mp4"></video></div>
   </section>
 
   <section class="chapitre" id="artistes">
-    <h2 class="display monte">Tes artistes,<br>en grand</h2>
-    <p class="texte monte" style="--rang:1">Sur la page d'un artiste, une grande image l'accueille, trouvée toute seule si tu as allumé la recherche en ligne. Tu préfères la tienne&#8239;? Glisse-la en haut de sa page, puis cadre-la à ton goût.</p>
-    <div class="monte" style="--rang:2"><ul class="points"><li>Son bandeau, trouvé tout seul</li><li>Ou ton image, glissée sur sa page</li><li>Cadrée à la main, comme sa photo</li></ul></div>
-    <div class="scene large monte"><img class="boucle fondu" src="artiste-fr.jpg" width="1600" height="1000" loading="lazy" alt="La page d'artiste de Zedor : en haut, un grand bandeau tiré de la pochette de « Pixel », son nom, puis ses morceaux les plus écoutés"></div>
+    <h2 class="display monte">Your artists,<br>up close</h2>
+    <p class="texte monte" style="--rang:1">On an artist’s page, a large image greets them, found on its own if you turned on online search. Prefer your own? Drop it at the top of their page, then frame it the way you like.</p>
+    <div class="monte" style="--rang:2"><ul class="points"><li>Their banner, found on its own</li><li>Or your image, dropped on their page</li><li>Framed by hand, like their photo</li></ul></div>
+    <div class="scene large monte"><img class="boucle fondu" src="artiste-en.jpg" width="1600" height="1000" loading="lazy" alt="Zedor’s artist page: a large banner from the “Pixel” cover at the top, their name, then their most played tracks"></div>
   </section>
 
   <section class="chapitre cote" id="annee">
-    <div class="affiche monte"><img src="affiche-fr.jpg" width="1248" height="1560" loading="lazy" alt="L’affiche « Ton année en musique » : l’album le plus écouté et son vinyle, les heures d’écoute, les artistes, le morceau et le mois de l’année"></div>
+    <div class="affiche monte"><img src="affiche-en.jpg" width="1248" height="1560" loading="lazy" alt="The “Your year in music” poster: the most played album and its vinyl, hours listened, artists, the song and the month of the year"></div>
     <div class="cote-texte">
-      <h2 class="display monte">Ton année<br>en musique</h2>
-      <p class="texte monte" style="--rang:1">Une affiche tirée de tes écoutes&nbsp;: ton album, tes artistes, ton morceau, ton mois. Elle est calculée sur ton PC, rien ne part en ligne, et tu l'enregistres en image si tu veux la montrer.</p>
-      <div class="monte" style="--rang:2"><ul class="points"><li>L'année, ou un seul mois</li><li>Calculée sur ton PC</li><li>À enregistrer en image</li></ul></div>
+      <h2 class="display monte">Your year<br>in music</h2>
+      <p class="texte monte" style="--rang:1">A poster drawn from your listening: your album, your artists, your song, your month. It is computed on your PC, nothing goes online, and you save it as an image if you want to show it.</p>
+      <div class="monte" style="--rang:2"><ul class="points"><li>The year, or a single month</li><li>Computed on your PC</li><li>Save it as an image</li></ul></div>
     </div>
   </section>
 
   <section class="reste">
-    <h2 class="display monte">Et tout le reste</h2>
-    <div class="themes"><div class="theme monte" style="--rang:0"><h3>L'écoute</h3><ul><li><b>Paroles en grand</b><span>En plein écran, sur la pochette floutée.</span></li><li><b>ReplayGain</b><span>Le même volume d'un album à l'autre.</span></li><li><b>Enchaînement sans blanc</b><span>Les lives s'enchaînent comme sur le disque.</span></li><li><b>Lecture aléatoire</b><span>Elle répartit les artistes et les albums.</span></li><li><b>La veilleuse</b><span>La musique baisse doucement, puis s'arrête.</span></li><li><b>Discographie</b><span>Ses albums dans l'ordre, repris où tu t'es arrêté.</span></li><li><b>Coups de cœur</b><span>Tes albums aimés, en une rangée de pochettes.</span></li><li><b>Last.fm</b><span>Tes écoutes envoyées à ton profil, si tu le veux.</span></li></ul></div><div class="theme monte" style="--rang:1"><h3>Ta collection</h3><ul><li><b>Doublons</b><span>Les MP3 de tes FLAC repérés, des Go rendus.</span></li><li><b>Nouveautés</b><span>Tes derniers ajouts en premier.</span></li><li><b>Hi-Res</b><span>Tes vrais fichiers haute résolution, réunis.</span></li><li><b>Paroles de tout</b><span>Cherchées pour toute ta collection.</span></li><li><b>Étiquettes</b><span>Titres, années, pochettes, avec Annuler.</span></li><li><b>Livrets</b><span>Tous tes livrets, rangés par artiste, à feuilleter.</span></li><li><b>Années</b><span>Ta collection rangée par année de sortie.</span></li><li><b>Artistes</b><span>En bulles ; sur sa page, sa photo, sa bio et ses albums autour.</span></li></ul></div><div class="theme monte" style="--rang:2"><h3>Au quotidien</h3><ul><li><b>Playlists</b><span>Import et export M3U8, pochettes dessinées.</span></li><li><b>Mes données</b><span>Tes écoutes et playlists, sur un autre PC.</span></li><li><b>Windows</b><span>Touches multimédia, boutons sous la miniature.</span></li><li><b>Double-clic</b><span>Un FLAC s'ouvre directement dans Laïyana.</span></li><li><b>Petit lexique</b><span>Les mots du son, expliqués simplement.</span></li><li><b>Français, anglais, espagnol</b><span>L'app parle ta langue. L'espagnol est en bêta.</span></li><li><b>Histoire de l’album</b><span>Quelques lignes sur sa sortie, tirées de Wikipédia.</span></li><li><b>Historique</b><span>Ce que tu as écouté, jour après jour.</span></li></ul></div></div>
+    <h2 class="display monte">And everything else</h2>
+    <div class="themes"><div class="theme monte" style="--rang:0"><h3>Listening</h3><ul><li><b>Full-screen lyrics</b><span>Full screen, over the blurred cover.</span></li><li><b>ReplayGain</b><span>The same volume from one album to the next.</span></li><li><b>Gapless playback</b><span>Live albums flow as they do on the record.</span></li><li><b>Smart shuffle</b><span>It spreads artists and albums evenly.</span></li><li><b>Sleep timer</b><span>Music fades gently, then stops.</span></li><li><b>Discography</b><span>Their albums in order, resumed where you left off.</span></li><li><b>Favourites</b><span>The albums you love, in a row of covers.</span></li><li><b>Last.fm</b><span>Your plays sent to your profile, if you want.</span></li></ul></div><div class="theme monte" style="--rang:1"><h3>Your collection</h3><ul><li><b>Duplicates</b><span>The MP3s of your FLACs spotted, gigabytes freed.</span></li><li><b>New arrivals</b><span>Your latest additions first.</span></li><li><b>Hi-Res</b><span>Your true high-resolution files, together.</span></li><li><b>Lyrics for everything</b><span>Fetched for your whole collection.</span></li><li><b>Tags</b><span>Titles, years, covers, with Undo.</span></li><li><b>Booklets</b><span>All your booklets, sorted by artist, to leaf through.</span></li><li><b>Years</b><span>Your collection sorted by release year.</span></li><li><b>Artists</b><span>As bubbles; on their page, photo, bio and albums around.</span></li></ul></div><div class="theme monte" style="--rang:2"><h3>Day to day</h3><ul><li><b>Playlists</b><span>M3U8 import and export, drawn covers.</span></li><li><b>My data</b><span>Your plays and playlists, on another PC.</span></li><li><b>Windows</b><span>Media keys, buttons under the taskbar preview.</span></li><li><b>Double-click</b><span>A FLAC opens straight in Laïyana.</span></li><li><b>Small glossary</b><span>The words of sound, explained simply.</span></li><li><b>English, French, Spanish</b><span>The app speaks your language. Spanish is in beta.</span></li><li><b>Album story</b><span>A few lines on its release, from Wikipedia.</span></li><li><b>History</b><span>What you listened to, day after day.</span></li></ul></div></div>
     <p class="formats monte">FLAC · ALAC · WavPack · APE · WAV · AIFF · DSF · DFF · MP3 · AAC · Ogg Vorbis</p>
   </section>
 
   <section class="offres" id="offres">
-    <h2 class="display monte">Gratuit, puis Pro</h2>
+    <h2 class="display monte">Free, then Pro</h2>
     <div class="deux">
       <div class="offre monte">
-        <h3>Gratuit, et complet</h3>
-        <p>Tout ce que tu as vu plus haut est gratuit et le restera. Sans compte, sans publicité, sans limite de collection.</p>
-        <ul><li>Lecture bit-perfect, WASAPI exclusif, ASIO, DSD</li><li>Sleeve, Flow, livrets, paroles, crédits</li><li>Pages d’artistes, avec bandeau</li><li>Égaliseur paramétrique</li><li>Doublons</li><li>Ton année en musique</li><li>Mises à jour comprises</li></ul>
-        <a class="store" href="https://apps.microsoft.com/detail/9N10WQ3F505S"><span class="fen"><i></i><i></i><i></i><i></i></span><span><small>Obtenir sur le</small>Microsoft Store</span></a>
+        <h3>Free, and complete</h3>
+        <p>Everything you saw above is free and will stay free. No account, no ads, no collection limit.</p>
+        <ul><li>Bit-perfect playback, WASAPI exclusive, ASIO, DSD</li><li>Sleeve, Flow, booklets, lyrics, credits</li><li>Artist pages, with banners</li><li>Parametric equalizer</li><li>Duplicates</li><li>Your year in music</li><li>Updates included</li></ul>
+        <a class="store" href="https://apps.microsoft.com/detail/9N10WQ3F505S"><span class="fen"><i></i><i></i><i></i><i></i></span><span><small>Get it from the</small>Microsoft Store</span></a>
       </div>
       <div class="offre pro monte" style="--rang:1">
-        <h3>Laïyana Pro, plus tard</h3>
-        <p>Un Pro optionnel viendra plus tard. Une licence, sans abonnement. Je préfère ne rien annoncer avant que ce soit prêt&nbsp;: laisse ton adresse, je t’écris le jour de la sortie.</p>
+        <h3>Laïyana Pro, coming later</h3>
+        <p>An optional Pro will come later. One licence, no subscription. I’d rather not announce anything before it’s ready: leave your address, I’ll write to you on release day.</p>
         
-        <p class="fine">Rien de ce qui est gratuit aujourd’hui ne passera au Pro.</p>
-        <a class="bouton attente" href="mailto:contact@laiyana.app?subject=Laïyana%20Pro%20:%20préviens-moi">Préviens-moi de la sortie</a>
-        <p class="attente-note">Un seul message, le jour de la sortie, à contact@laiyana.app</p>
+        <p class="fine">Nothing that’s free today will ever move to Pro.</p>
+        <a class="bouton attente" href="mailto:contact@laiyana.app?subject=Laïyana%20Pro:%20tell%20me%20when%20it%20is%20out">Tell me when it is out</a>
+        <p class="attente-note">One message only, on release day, to contact@laiyana.app</p>
       </div>
     </div>
   </section>
 
   <section class="faq" id="questions">
     <h2 class="display monte">Questions</h2>
-    <details open><summary>J'ai besoin d'un DAC&#8239;?</summary><p>Non. En mode studio, Laïyana joue en bit-perfect sur la carte son de ton ordinateur. Un DAC et un bon casque te permettent d'entendre tout ce que tes fichiers contiennent, surtout en Hi-Res.</p></details><details><summary>Quelle différence entre WASAPI exclusif et ASIO&#8239;?</summary><p>Les deux contournent le mélangeur de Windows. WASAPI exclusif marche avec toutes les cartes&#8239;; ASIO passe par le pilote du fabricant de ton DAC.</p></details><details><summary>Ma collection reste sur mon PC&#8239;?</summary><p>Oui. Laïyana lit tes dossiers, ne déplace rien sans te le demander, et ne l'envoie nulle part. Les recherches en ligne (infos d'artistes, paroles) sont éteintes par défaut, se font sans compte et n'envoient que des noms et des titres.</p></details><details><summary>Où Laïyana trouve-t-il les livrets&#8239;?</summary><p>Avec ta musique, sans rien installer d'autre&nbsp;: les scans du dossier de l'album et de ses sous-dossiers d'images (Scans, Artwork, Booklet…), dans l'ordre de leurs noms, et les livrets en PDF, page par page. La simple pochette ne compte pas comme un livret. L'aperçu d'un album indique son nombre de pages, la grille a un filtre «&#8239;Avec livret&#8239;», et tu les feuillettes en grand dans Sleeve.</p></details><details><summary>Et sur Mac ou Linux&#8239;?</summary><p>Pas pour l'instant&nbsp;: Laïyana est fait pour Windows, où il parle directement à ta carte son.</p></details><details><summary>Comment tu gagnes ta vie&#8239;?</summary><p>Laïyana est gratuit, sans compte ni publicité. Plus tard viendra un Pro optionnel, une licence sans abonnement. Rien de ce qui est gratuit aujourd’hui ne passera au Pro.</p></details><details><summary>Je veux juste écouter un fichier.</summary><p>Ouvre un fichier, il se joue. Range ta musique quand tu veux&nbsp;: double-clique sur un morceau ou glisse-le sur la fenêtre, Laïyana le lit tout de suite, sans rien ranger. Ta collection peut attendre.</p></details><details><summary>Je préfère la ligne de commande.</summary><p>Avec winget, l'outil d'installation de Windows&nbsp;: <code>winget install 9N10WQ3F505S</code>. C'est la même app que sur le Store, avec ses mises à jour.</p></details><details><summary>J'ai trouvé un bug.</summary><p>Appuie sur Ctrl + Maj + R dans l'app&nbsp;: un rapport est copié. Colle-le dans un signalement sur GitHub, ou envoie-le à contact@laiyana.app.</p></details>
+    <details open><summary>Do I need a DAC?</summary><p>No. In studio mode, Laïyana plays bit-perfect on your computer’s sound card. A DAC and good headphones let you hear everything your files hold, especially in Hi-Res.</p></details><details><summary>What is the difference between WASAPI exclusive and ASIO?</summary><p>Both bypass the Windows mixer. WASAPI exclusive works with every card; ASIO goes through your DAC maker’s driver.</p></details><details><summary>Does my collection stay on my PC?</summary><p>Yes. Laïyana reads your folders, moves nothing without asking, and never sends it anywhere. Online lookups (artist info, lyrics) are off by default, need no account and only send names and titles.</p></details><details><summary>Where does Laïyana find booklets?</summary><p>With your music, with nothing else to install: the scans in the album folder and its image subfolders (Scans, Artwork, Booklet…), in name order, and PDF booklets, page by page. The cover alone does not count as a booklet. An album preview shows its page count, the grid has a “With booklet” filter, and you leaf through them full size in Sleeve.</p></details><details><summary>What about Mac or Linux?</summary><p>Not for now: Laïyana is made for Windows, where it talks straight to your sound card.</p></details><details><summary>What’s the catch?</summary><p>Laïyana is free, no account, no ads. An optional Pro will come later, one licence, no subscription. Nothing that’s free today will ever move to Pro.</p></details><details><summary>I just want to play a file.</summary><p>Open a file, it plays. Sort your music whenever you like: double-click a track or drop it on the window, and Laïyana plays it right away, nothing to sort first. Your library can wait.</p></details><details><summary>I prefer the command line.</summary><p>With winget, Windows’ package manager: <code>winget install 9N10WQ3F505S</code>. It’s the same app as on the Store, with its updates.</p></details><details><summary>I found a bug.</summary><p>Press Ctrl + Shift + R in the app: a report is copied. Paste it into an issue on GitHub, or email it to contact@laiyana.app.</p></details>
   </section>
 
   <section class="fin">
     <img class="monte" src="icone.png" alt="">
-    <h2 class="display monte" style="--rang:1">Remets un disque</h2>
-    <div class="monte" style="--rang:2"><a class="store" href="https://apps.microsoft.com/detail/9N10WQ3F505S"><span class="fen"><i></i><i></i><i></i><i></i></span><span><small>Obtenir sur</small>Microsoft Store</span></a></div>
+    <h2 class="display monte" style="--rang:1">Put a record on</h2>
+    <div class="monte" style="--rang:2"><a class="store" href="https://apps.microsoft.com/detail/9N10WQ3F505S"><span class="fen"><i></i><i></i><i></i><i></i></span><span><small>Get it from</small>Microsoft Store</span></a></div>
   </section>
 
   <footer>
-    <span>© 2026 Cédric Vilmen</span><a href="quoi-de-neuf.html">Quoi de neuf</a><a href="confidentialite.html">Confidentialité</a><a href="mentions-legales.html">Mentions légales</a><a href="https://github.com/gwadalbapro-rg/laiyana/blob/main/LICENSE.txt">Licence</a><a href="https://github.com/gwadalbapro-rg/laiyana/issues">GitHub</a><a href="mailto:contact@laiyana.app">Contact</a><span class="langue bas"><b>FR</b> · <a href="en.html">EN</a></span>
-    <span class="droite">Laïyana, en hommage à une petite fille au casque.</span>
+    <span>© 2026 Cédric Vilmen</span><a href="whats-new.html">What's new</a><a href="privacy.html">Privacy</a><a href="legal.html">Legal notice</a><a href="https://github.com/gwadalbapro-rg/laiyana/blob/main/LICENSE.txt">Licence</a><a href="https://github.com/gwadalbapro-rg/laiyana/issues">GitHub</a><a href="mailto:contact@laiyana.app">Contact</a><span class="langue bas"><b>EN</b> · <a href="fr.html">FR</a></span>
+    <span class="droite">Laïyana, a tribute to a little girl with headphones.</span>
   </footer>
 </div>
-<a class="haut" href="#" aria-label="Remonter en haut"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+<a class="haut" href="#" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
 <script>
   document.documentElement.classList.add('js');
   (() => {
