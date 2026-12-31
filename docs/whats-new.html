@@ -85,6 +85,7 @@
     <h1 class="display">What's new</h1>
     <p class="sous">Every Laïyana release, what was fixed and what was improved. Most fixes come from your reports.</p>
     <ol class="frise" aria-label="Releases, newest first">
+      <li><a href="#v1-6-50"><b>1.6.50</b><time datetime="2026-12-31">December 31, 2026</time><span>Better protection for your play counts, tags and files.</span></a></li>
       <li><a href="#v1-6-40"><b>1.6.40</b><time datetime="2026-12-28">December 28, 2026</time><span>Fixes for stuck covers and the December recap.</span></a></li>
       <li><a href="#v1-6-39"><b>1.6.39</b><time datetime="2026-12-28">December 28, 2026</time><span>Your “Early days” recap, fixes for Esc and booklets.</span></a></li>
       <li><a href="#v1-6-38"><b>1.6.38</b><time datetime="2026-12-27">December 27, 2026</time><span>History keeps every play, screen saver fixed.</span></a></li>
@@ -101,6 +102,28 @@
     </ol>
   </header>
 
+  <section class="version" id="v1-6-50">
+    <div class="tete"><h2 class="display">1.6.50</h2><time datetime="2026-12-31">December 31, 2026</time></div>
+    <h3>Changed</h3>
+    <ul>
+      <li>Back covers are now searched one album at a time, with a right-click. Across a whole library, too many of the images were CD backs. The ones already found stay.</li>
+    </ul>
+    <h3>Fixed</h3>
+    <ul>
+      <li>When Laïyana renames, organizes or copies your tracks, they stay in History and in your recap.</li>
+      <li>A single damaged WAV file no longer blocks your whole library at startup.</li>
+      <li>Editing the tags of a very large WAV can no longer cut the audio. If the file is unusual, Laïyana leaves it alone and tells you.</li>
+      <li>Editing a tag keeps the cover and the other info in WavPack files, Monkey’s Audio files and some MP3s.</li>
+      <li>A track opened with a double-click starts at your volume, and closing Laïyana while it loads no longer empties the queue.</li>
+      <li>A folder that looks empty, on a network drive or a USB stick, no longer makes its tracks and their play counts disappear.</li>
+      <li>“Undo” brings your play counts back after you remove a track, or reset your stats twice in a row.</li>
+      <li>Going back from Flow to an album, the text no longer flickers.</li>
+      <li>When you leave Now Playing, the screen fades out gently instead of vanishing at once.</li>
+      <li>On a touchpad, a quick swipe in Flow no longer skips two covers.</li>
+      <li>In right-click menus, the arrow keys work again.</li>
+      <li>Esc closes the Properties window or the signal path without affecting what’s behind it.</li>
+    </ul>
+  </section>
     <section class="version" id="v1-6-40">
     <div class="tete"><h2 class="display">1.6.40</h2><time datetime="2026-12-28">December 28, 2026</time></div>
     <h3>Fixed</h3>

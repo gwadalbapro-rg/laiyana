@@ -41,7 +41,7 @@ It's named after my little niece, Laïyana, who has been my biggest inspiration.
 - **Flow**: your whole collection as a full-screen wall of covers. Flip a cover to see its tracklist.
 - **Sleeve**: open any cover full size, turn it over to see the back, and leaf through the booklet scans from the album folder.
 - **Now Playing**: a big cover with a record that slides out and spins while it plays, synced lyrics, and a listening mode where everything else fades away.
-- **Tidy**: rename and organize your files and folders from their tags, with a preview and undo.
+- **File organizer**: rename and organize your files and folders from their tags, with a preview and undo.
 - **Artist pages** with photo, biography and your listening history. Click the photo and their albums **bloom** around it, by year.
 - **Hi-Res overview**: how much of your library goes beyond CD quality, and which albums.
 - **Favorites** and **New arrivals**: your latest loves and additions, each with its own page.
